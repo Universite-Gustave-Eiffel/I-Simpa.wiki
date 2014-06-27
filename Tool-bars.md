@@ -1,12 +1,12 @@
 # Toolbars
 Toolbars are short-cuts of the menu bars.
-* Toolbar 'Project': see also menu 'Files'
+* Toolbar 'Project': see also [Menu 'File'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-%27file%27)
     * Create new project;
     * Open new project;
     * Save the project with the current filename;
     * Save the project with a new filename.
 
-* Toolbar 'View/Camera': see also menu 'View'
+* Toolbar 'View/Camera': see also [Menu 'View'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-View)
     * 3D display:
         * 3D with faces (interior);
         * 3D without faces, all lines;
