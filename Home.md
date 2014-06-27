@@ -118,7 +118,7 @@ The main concepts of I-Simpa are:
 
 ## Tutorials
 
-* Study of teaching room
+* [Study of teaching room](https://github.com/Ifsttar/I-Simpa/wiki/Study-of-teaching-room)
 * Study of a concert Hall
 * Study of an industrial hall
 * Scripting examples
