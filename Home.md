@@ -92,7 +92,7 @@ The main concepts of I-Simpa are:
     * Multi-monitors viewing
 
 ## Interface description
-* Basic description
+* [Basic description](https://github.com/Ifsttar/I-Simpa/wiki/basic-description)
 * Menus
     * Menu 'File'
     * Menu 'Edition'
