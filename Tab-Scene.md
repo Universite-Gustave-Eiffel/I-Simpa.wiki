@@ -118,7 +118,7 @@ A right click on a sound source folder (such as 'Sound sources' or subfolders wi
 
 * 'New source': creates a new sound source in the folder;
 * 'New group': creates a new group of sound source in the folder;
-* 'Create a line of sound sources': creates a line of sound sources (s[see here for the manipulation of sound sources](https://github.com/Ifsttar/I-Simpa/wiki/manipulation-of-receivers)). After creation, each sound source can be individually modified. tip By changing the 'Time delay (s)' of each sound source, a line source can also be used to model a movable sound source.;
+* 'Create a line of sound sources': creates a line of sound sources ([see here for the manipulation of sound sources](https://github.com/Ifsttar/I-Simpa/wiki/manipulation-of-receivers)). After creation, each sound source can be individually modified. tip By changing the 'Time delay (s)' of each sound source, a line source can also be used to model a movable sound source.;
 * 'All sources': this option open a new contextual menu, only if the folder is not empty:
     * 'Enable': enables all sound sources in the folder;
     * 'Disable': disables all sound sources in the folder;
