@@ -100,7 +100,7 @@ The main concepts of I-Simpa are:
     * [Menu 'Tools'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-Tools)
     * [Menu 'View'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-View)
     * [Menu 'Windows'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-Windows)
-    * [Menu 'Help'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-Help)
+    * Menu 'Help'
 * Tool bars
 * 'Project' window
     * Principle, definitions and common functionalities
