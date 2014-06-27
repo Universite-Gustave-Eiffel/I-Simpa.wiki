@@ -1,4 +1,3 @@
-
 ## I-Simpa User Guide
 Release version of I-Simpa: 1.2.4
 Release version of SPPS: 2.2.1
@@ -93,58 +92,57 @@ The main concepts of I-Simpa are:
     * Multi-monitors viewing
 
 ## Interface description
-
-    * Basic description
-    * Menus
-        * Menu 'File'
-        * Menu 'Edition'
-        * Menu 'Animation'
-        * Menu 'Tools'
-        * Menu 'View'
-        * Menu 'Windows'
-        * Menu 'Help'
-    * Tool bars
-    * 'Project' window
-        * Principle, definitions and common functionalities
-        * Tab 'Scene'
-        * Tab 'Calculation'
-        * Tab 'results'
-    * 'Properties' window
-    * 'Console' window
+* Basic description
+* Menus
+    * Menu 'File'
+    * Menu 'Edition'
+    * Menu 'Animation'
+    * Menu 'Tools'
+    * Menu 'View'
+    * Menu 'Windows'
+    * Menu 'Help'
+* Tool bars
+* 'Project' window
+    * Principle, definitions and common functionalities
+    * Tab 'Scene'
+    * Tab 'Calculation'
+    * Tab 'results'
+* 'Properties' window
+* 'Console' window
 
 ## Thematics
 
-    * Scene configuration
-    * Calculation configuration
-    * Visualization of results
+* Scene configuration
+* Calculation configuration
+* Visualization of results
 
 ## Tutorials
 
-   * Study of teaching room
-   * Study of a concert Hall
-   * Study of an industrial hall
-   * Scripting examples
+* Study of teaching room
+* Study of a concert Hall
+* Study of an industrial hall
+* Scripting examples
 
 ## Additional resources
 ### Reference 
 
-    * SPPS code
-    * TCR code
+* SPPS code
+* TCR code
 
 ## Extend I-Simpa
 ### Personalize I-Simpa
 
-    * Change icons
-    * Add colormap
-    * Add/modify language files
+* Change icons
+* Add colormap
+* Add/modify language files
 
 ### I-Simpa format files
 ### Create Toolboxes
 ## Appendix
 
-    * Room acoustics parameters
-    * Warning and error messages
-    * ISO Standards
+* Room acoustics parameters
+* Warning and error messages
+* ISO Standards
 
 ## Privacy, property and trademarks
 ### Web publications
