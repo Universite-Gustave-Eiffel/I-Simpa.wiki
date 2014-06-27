@@ -96,7 +96,7 @@ The main concepts of I-Simpa are:
 * Menus
     * [Menu 'File'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-%27file%27)
     * [Menu 'Edition'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-Edition)
-    * [Menu 'Animation'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-Edition)
+    * [Menu 'Animation'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-Animation)
     * [Menu 'Tools'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-Tools)
     * [Menu 'View'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-View)
     * [Menu 'Windows'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-Windows)
