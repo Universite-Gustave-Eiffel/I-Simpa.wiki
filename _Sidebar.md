@@ -2,6 +2,6 @@
 * [Introducing I-Simpa](https://github.com/Ifsttar/I-Simpa/wiki#introducing-i-simpa)
 * [Interface description](https://github.com/Ifsttar/I-Simpa/wiki#interface-description)
     * [Basic description](https://github.com/Ifsttar/I-Simpa/wiki/basic-description)
-    * [Tool bars](https://github.com/Ifsttar/I-Simpa/wiki/tool-bars)
+    * [Tool bars](https://github.com/Ifsttar/I-Simpa/wiki/Tool-bars)
     * ['Properties' window](https://github.com/Ifsttar/I-Simpa/wiki/properties-window)
     * ['Console' window](https://github.com/Ifsttar/I-Simpa/wiki/console-window)
