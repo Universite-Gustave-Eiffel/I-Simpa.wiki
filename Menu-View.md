@@ -60,4 +60,4 @@ Allow to save the 3D view in a file ('.PNG', '.JPG', '.BMP':
 **'Change language'**:<br\>
 Open a Dialog box to select the language of the interface. The choice is enable after restarting I-Simpa.
 
-info Multi-languages is supported by I-Simpa. Users can build their own language files or modify existing files. See the procedure here.
+info Multi-languages is supported by I-Simpa. Users can build their own language files or modify existing files.
