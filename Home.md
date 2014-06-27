@@ -103,8 +103,8 @@ The main concepts of I-Simpa are:
     * Menu 'Help'
 * [Tool bars](https://github.com/Ifsttar/I-Simpa/wiki/Tool-bars)
 * 'Project' window
-    * Principle, definitions and common functionalities
-    * Tab 'Scene'
+    * [Principle, definitions and common functionalities](https://github.com/Ifsttar/I-Simpa/wiki/Principle-definitions-and-common-functionalities)
+    * [Tab 'Scene'](https://github.com/Ifsttar/I-Simpa/wiki/Tab-Scene)
     * Tab 'Calculation'
     * Tab 'results'
 * 'Properties' window
