@@ -155,4 +155,4 @@ All publications within the I-Simpa website are properties of the Ifsttar (Frenc
 
 ### Trademarks
 
-Products and brand names are trademarks™ or registered® trademarks of their respective holders. [License](https://github.com/Ifsttar/I-Simpa/tree/master/Docs/License.txt)
+Products and brand names are trademarks™ or registered® trademarks of their respective holders.
