@@ -1,5 +1,3 @@
-# Tab 'Scene'
-
 In the **tree 'Data'**, users define all needed information, in a acoustic point of view, in order to be able to realize an acoustical calculation. This means, surface material, sound sources, receivers (punctual and plane), as well as other needed data in function of the numerical code (for example, SPPS can also take into account fitting zones).
 
 In the **tree 'Project'**, users define all general information (environmental data, configuration, information…) and common database (material and spectrum).
