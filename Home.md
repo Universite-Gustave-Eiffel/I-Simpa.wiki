@@ -17,54 +17,25 @@ If you want to report comments concerning this documentation, please send a mail
 # Introducing I-Simpa
 ## I-Simpa presentation
 
-<TABLE BORDER="0" CELLSPACING="0">
-    <TR>
-        <TD  PADDING="0">
-            <B>I-Simpa</B> is a graphical user unterface (GUI) developed to host three-dimensional
-            numerical codes for the modeling of sound propagation in complex geometrical domains.<br \>
-            Although I-Simpa is well adapted for energetic models (ray-tracing, sound-particle tracing,
-            theory of reverberation…), it can be extend to use ondulatory approaches.<br\>
+<IMG ALIGN="center" SRC="https://raw.githubusercontent.com/Ifsttar/I-Simpa/master/Docs/images/wiki%20pictures/illustration_i_simpa_room-Home_page.png"  WIDTH=300 HEIGHT=150  ALT="Illusion I-Simpa Room" TITLE="Illusion I-Simpa Room">
 
-            <B>I-Simpa</B> alone is not a calculation software, but is equivalent to a pre and post-processor
-             for acoustic codes. One or more numerical codes must be added in order to obtain a fully
-            functional system. At the present time, I-Simpa is delivered with two codes (TCR and SPPS,
-            see information here).
-        </TD>
-        <TD PADDING="0">
-            <IMG SRC="https://raw.githubusercontent.com/Ifsttar/I-Simpa/master/Docs/images/wiki%20pictures/illustration_i_simpa_room-Home_page.png"  WIDTH=300 HEIGHT=150
-             ALT="Illusion I-Simpa Room"
-             TITLE="Illusion I-Simpa Room">
-        </TD>
-    </TR>
-</TABLE>
+**I-Simpa** is a graphical user unterface (GUI) developed to host three-dimensional numerical codes for the modeling of sound propagation in complex geometrical domains.<br \>
+Although I-Simpa is well adapted for energetic models (ray-tracing, sound-particle tracing, theory of reverberation…), it can be extend to use ondulatory approaches.<br\>
+
+**I-Simpa** alone is not a calculation software, but is equivalent to a pre and post-processor
+for acoustic codes. One or more numerical codes must be added in order to obtain a fully functional system. At the present time, I-Simpa is delivered with two codes (TCR and SPPS,see information here).
 
 Classical applications are room and building acoustics, environmental noise and industrial noise, but it can be easily extend to other applications concerning the sound propagation in 3D environments (interior of vehicle, sound in cavities…).
 
-<TABLE BORDER="0" CELLSPACING="0">
-    <TR>
-        <TD  PADDING="0">
-            The main concepts of I-Simpa are:
+The main concepts of I-Simpa are:
 
-            <ul>
-                <li>
-                   <B>a functional GUI</B>: elements and components are organized in tree structures, to easily access     to all information, parameters and properties. Many features are proposed for helping users…
-                </li>
-                <li>
-                   <B>an ‘open’ system</B>: all information and data are organized in spreadsheets that can be         displayed, exported, copied…
-                </li>
-                <li>
-                    <B>an ‘open’ software</B>: each user can integrate its own numerical propagation code, develop its own functionalities within the interface for its own applications… All have been done in order you can extend I-Simpa easily.
-                </li>
+* **a functional GUI**: elements and components are organized in tree structures, to easily access     to all information, parameters and properties. Many features are proposed for helping users…
+* **an ‘open’ system**: all information and data are organized in spreadsheets that can be         displayed, exported, copied…
+* **an ‘open’ software**:each user can integrate its own numerical propagation code, develop its own functionalities within the interface for its own applications… All have been done in order you can extend I-Simpa easily.
 
-            <B>I-Simpa</B> has been initially developed as a research tool (i.e. for research laboratories), but can also be a very efficient tool for a professional or commercial use.
-        </TD>
-        <TD PADDING="0">
-            <IMG SRC="https://raw.githubusercontent.com/Ifsttar/I-Simpa/master/Docs/images/wiki%20pictures/illustration_i_simpa_urban-Home_page.png"  WIDTH=300 HEIGHT=250
-             ALT="Illusion I-Simpa Urban"
-             TITLE="Illusion I-Simpa Urban">
-        </TD>
-    </TR>
-</TABLE>
+**I-Simpa** has been initially developed as a research tool (i.e. for research laboratories), but can also be a very efficient tool for a professional or commercial use.
+
+<IMG ALIGN="center" SRC="https://raw.githubusercontent.com/Ifsttar/I-Simpa/master/Docs/images/wiki%20pictures/illustration_i_simpa_urban-Home_page.png"  WIDTH=300 HEIGHT=250  ALT="Illusion I-Simpa Urban" TITLE="Illusion I-Simpa Urban">
 
 ## Functionalities
 
