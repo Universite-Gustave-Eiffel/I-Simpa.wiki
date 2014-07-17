@@ -92,9 +92,9 @@ A right click on a receiver folder (such as 'Punctual receivers' or subfolders w
 
 * 'New receiver': create one receiver in a folder;
 * 'New group': creates a new folder for punctual receivers. tip Use this option, if you want to organize the receivers, to associate receivers with workplaces…
-* 'Build a receiver grid': creates a grid of receiver ([see here for the manipulation of receivers](https://github.com/Ifsttar/I-Simpa/wiki/manipulation-of-receivers)). After creation, each receiver can be individually modified;
-* 'Rotation of receivers': rotates a set of receivers ([see here for the manipulation of receivers](https://github.com/Ifsttar/I-Simpa/wiki/manipulation-of-receivers));
-* 'Translation of receivers': rotates a set of receivers ([see here for the manipulation of receivers](https://github.com/Ifsttar/I-Simpa/wiki/manipulation-of-receivers));
+* 'Build a receiver grid': creates a grid of receiver ([see here for the manipulation of receivers](https://github.com/Ifsttar/I-Simpa/wiki/Manipulating-punctual-receivers-and-sound-sources)). After creation, each receiver can be individually modified;
+* 'Rotation of receivers': rotates a set of receivers ([see here for the manipulation of receivers](https://github.com/Ifsttar/I-Simpa/wiki/Manipulating-punctual-receivers-and-sound-sources));
+* 'Translation of receivers': rotates a set of receivers ([see here for the manipulation of receivers](https://github.com/Ifsttar/I-Simpa/wiki/Manipulating-punctual-receivers-and-sound-sources));
 * 'Orient the group to…': orients all the receivers to a specific position (it opens a Dialog box; user have to define the position (x,y,z) to point);
 * 'Copy/Paste': important When a receiver or a group of receivers is copy/paste, the name of the receivers is unchanged, but each receiver is unique. In practice, it is recommended to rename one of the receivers.
 
@@ -118,12 +118,12 @@ A right click on a sound source folder (such as 'Sound sources' or subfolders wi
 
 * 'New source': creates a new sound source in the folder;
 * 'New group': creates a new group of sound source in the folder;
-* 'Create a line of sound sources': creates a line of sound sources ([see here for the manipulation of sound sources](https://github.com/Ifsttar/I-Simpa/wiki/manipulation-of-receivers)). After creation, each sound source can be individually modified. tip By changing the 'Time delay (s)' of each sound source, a line source can also be used to model a movable sound source.;
+* 'Create a line of sound sources': creates a line of sound sources ([see here for the manipulation of sound sources](https://github.com/Ifsttar/I-Simpa/wiki/Manipulating-punctual-receivers-and-sound-sources)). After creation, each sound source can be individually modified. tip By changing the 'Time delay (s)' of each sound source, a line source can also be used to model a movable sound source.;
 * 'All sources': this option open a new contextual menu, only if the folder is not empty:
     * 'Enable': enables all sound sources in the folder;
     * 'Disable': disables all sound sources in the folder;
-    * 'Rotation': rotates all sound sources in the folder ([see here for the manipulation of sound sources](https://github.com/Ifsttar/I-Simpa/wiki/manipulation-of-receivers));
-    * 'Translation': translates all sound sources in the folder ([see here for the manipulation of sound sources](https://github.com/Ifsttar/I-Simpa/wiki/manipulation-of-receivers));
+    * 'Rotation': rotates all sound sources in the folder ([see here for the manipulation of sound sources](https://github.com/Ifsttar/I-Simpa/wiki/Manipulating-punctual-receivers-and-sound-sources));
+    * 'Translation': translates all sound sources in the folder ([see here for the manipulation of sound sources](https://github.com/Ifsttar/I-Simpa/wiki/Manipulating-punctual-receivers-and-sound-sources));
 * 'Copy'/'Paste': important When a source or a group of source is copy/paste, the name of the sources is unchanged, but each source is unique. In practice, it is recommended to rename one of the sources.
 
 **Description**<br\>
