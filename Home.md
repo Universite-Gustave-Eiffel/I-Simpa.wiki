@@ -6,9 +6,9 @@ info Note that illustration may referred to previous versions of I-Simpa.
 
 **How to read this documentation**: Please be careful to the following notations:
 
-* tip means an **tip** that can be useful for users
-* ![info](\\C:\Users\Jimmy\I-Simpa\Docs\wiki icones\i_info_icon.png) is just an **information**
-* important refers to an **important information**, which must be read with attention by users.
+* ![tip](https://raw.githubusercontent.com/Ifsttar/I-Simpa/master/Docs/images/wiki%20icones/i_tip_icon.png) means an **tip** that can be useful for users
+* ![info](https://raw.githubusercontent.com/Ifsttar/I-Simpa/master/Docs/images/wiki%20icones/i_info_icon.png) is just an **information**
+* ![important](https://raw.githubusercontent.com/Ifsttar/I-Simpa/master/Docs/images/wiki%20icones/i_important_icon.png) refers to an **important information**, which must be read with attention by users.
 
 If you want to report comments concerning this documentation, please send a mail to:
 [contact us](mailto:i-simpa@ifsttar.fr)
