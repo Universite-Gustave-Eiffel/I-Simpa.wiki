@@ -1,5 +1,3 @@
-# Import options
-
 When importing a 3D geometry, several options are available.
 
 **'Average model remesh'**<br\>Allow to build an approximate model from the 3D scene which is imported.
