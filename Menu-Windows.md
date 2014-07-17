@@ -1,6 +1,3 @@
-
-# Menu 'Windows'
-
 **'Reinitialize interface'**<br\>
 Restore the default configuration of the interface
 
