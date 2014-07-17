@@ -1,4 +1,3 @@
-# Toolbars
 Toolbars are short-cuts of the menu bars.
 * Toolbar 'Project': see also [Menu 'File'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-%27file%27)
     * Create new project;
