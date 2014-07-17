@@ -1,5 +1,3 @@
-#Menu 'File'
-
 **'New project'**<br\>Create a new project (empty project)
 
 **'Open project'**<br\>Open an existing project with the I-Simpa file format *.proj
