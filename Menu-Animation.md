@@ -1,5 +1,3 @@
-# Menu 'Animation'
-
 **'Play'**<br\>
 Play an animation within I-Simpa (see also Toolbar 'Animation'). This is functional only if compatible data have been loaded.
 
