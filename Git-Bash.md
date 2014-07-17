@@ -1,5 +1,3 @@
-## Git Bash
-
 Download Git Bash from <a href="http://git-scm.com/downloads">this</a> link and choose the windows version.<br \>
 You don't need to change anything in the basic configuration of the installing accept for the widget "choosing the ssh executable":
 Select Putty or Tortoise Plink and run the installation.
