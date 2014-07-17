@@ -1,5 +1,3 @@
-# Menu 'Tools'
-
 info This part of the menu propose practical tools for I-Simpa users. Tools can be added by users using Python scripts, preferably in this location.
 
 ### **'File results process'**<br\>
