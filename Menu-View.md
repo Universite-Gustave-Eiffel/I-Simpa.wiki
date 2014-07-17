@@ -1,5 +1,3 @@
-# Menu 'View'
-
 Display modes for the 3D view of the geometry:
 
 * **'Face'**:
