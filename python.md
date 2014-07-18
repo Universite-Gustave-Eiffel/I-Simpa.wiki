@@ -13,16 +13,26 @@ Download <a href="http://kent.dl.sourceforge.net/project/pygccxml/pyplusplus/pyp
 
 Extract the archive where you want, you could remove the directory after using it.
 
-Go to the root directory using Git bash for example, and run setup.py as follow: python setup.py install.
+Go to the root directory using Git bash for example, and run setup.py as follow: `python setup.py install`.
 
 It should add a pyplusplus directory to Python26\Lib\site-pakages\.
+
+* Pygccxml
+
+Download <a href="http://skylink.dl.sourceforge.net/project/pygccxml/pygccxml/pygccxml-1.0/pygccxml-1.0.0.zip">Pygccxml</a>.
+
+Extract the archive where you want, you could remove the directory after using it.
+
+Go to the root directory using Git bash for example, and run setup.py as follow: `python setup.py install`.
+
+It should add a pygccxml directory to Python26\Lib\site-pakages\.
 
 * Snakefood
 Download <a href="https://pypi.python.org/packages/source/s/snakefood/snakefood-1.4.tar.gz">Snakefood</a>.
 
 Extract the archive where you want, you could remove the directory after using it.
 
-Go to the root directory using Git bash for example, and run setup.py as follow: python setup.py install.
+Go to the root directory using Git bash for example, and run setup.py as follow: `python setup.py install`.
 
 It should add a snakefood directory to Python26\Lib\site-pakages\.
 
