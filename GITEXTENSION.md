@@ -9,7 +9,7 @@ KDiff is a useful software that make easier to compare files or even directories
 Git Bash is a Linux terminal like, it will offer you to have the same
 commands line than in your linux environment for most of its. It will permite to configure your access to the Github server.
 
-You don't need to change anything in the basic configuration of the installing accept for the widget "choosing the ssh executable": Select Putty or Tortoise Plink and run the installation.
+You don't need to change anything in the basic configuration of the installing accept for the widget `choosing the ssh executable`: Select Putty or Tortoise Plink and run the installation.
 
 You will see many advantages to use this shell instead of cmd or PowerShell.
 
