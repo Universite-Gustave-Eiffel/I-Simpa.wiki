@@ -20,3 +20,6 @@ You could now interact with Github platform, using the native Github commands.
 You could have some information about all commands that allow Git by writing "git" in Git Bash, it will display an list with all commands and a quick description for each of them.
 
 If you wish to find more information you could also watch <a href="http://www.siteground.com/tutorials/git/commands.htm">this</a>.
+
+
+<a href="https://github.com/Ifsttar/I-Simpa/wiki/boost">Next step</a>
