@@ -17,7 +17,7 @@ Go to the root directory using Git bash for example, and run setup.py as follow:
 It should add a pyplusplus directory to Python26\Lib\site-pakages\.
 
 * Snakefood
-Download <a href="http://kent.dl.sourceforge.net/project/pygccxml/pyplusplus/pyplusplus-1.0/pyplusplus-1.0.0.zip">Pyplusplus</a>.
+Download <a href="https://pypi.python.org/packages/source/s/snakefood/snakefood-1.4.tar.gz">Snakefood</a>.
 
 Extract the archive where you want, you could remove the directory after using it.
 
