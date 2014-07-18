@@ -1,0 +1,19 @@
+To install wxWidgets you will need first to get <a href="https://wiki.wxwidgets.org/Installing_MinGW_under_Windows">MinGW</a>. In the Manager page select the Basic setup and in the list display check : 
+* mingw-base
+* gcc-g++
+* msys-base
+
+And run "Apply changes"
+
+After that you could download <a href="https://sourceforge.net/projects/wxwindows/files/2.9.1/wxWidgets-2.9.1.zip/download">wxWidgets</a> and extract it in your isimpa_lib directory. But don't forget to write "wxWidgets-2.9.1" in the destionation path.
+
+As Boost, put wxWidgets path in your environment variables, with the variable name ="WXWIN" and variable value ="C:\path_to_wxWidgets".
+
+Run Visual Studio and load the project wx from wxWidgets\build\msw\wx.dsw. Say yes to the conversion of these projects, and after select all of its and edit its properties. Go to configuration properties\C/C++\Code generation. Check if the configuration is "Release" and in the runtime bibliotheque select /MT and for the configuration "Debug" /MD.
+
+Run two time the building of wxWidgets, one in debug, one in release.
+It will generate an error "missing setup.h", rebuild the solution again and it will work this time.
+
+You should compile for both compilation with no project failed.
+
+<a href="https://github.com/Ifsttar/I-Simpa/wiki/python">Next step</a>
