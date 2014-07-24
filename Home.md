@@ -1,5 +1,5 @@
 ## I-Simpa User Guide
-Release version of I-Simpa: 1.2.4
+Release version of I-Simpa: 1.2.3
 Release version of SPPS: 2.2.1
 
 info Note that illustration may referred to previous versions of I-Simpa.
