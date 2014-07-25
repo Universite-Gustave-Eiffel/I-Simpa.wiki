@@ -7,6 +7,8 @@ You will need 3 more libraries, part of python:
    * To compile it you will need to use <a href="">Cmake-GUI</a>: open Cmake-Gui, put the source code path, and the  path where cmake will build the binaries, here it's Lib\site-packages\gccxml and select Visual Studio 9 2008 as generator for this project. 
 
     * Check if in Lib\site-packages\gccxml\bin you can find gccxml + gccxml_cc1plus and gccxml_vcconfig.
+    * Put the path for gccxml in your windows environment:
+Open Configuration panel, System and security, System, advanced system parameters, environment variables and in the list for your own account, create a new variable with variable name = `GCCXML` and variable value = `C:\path_to_gccxml`. Click Ok as long as the windows are still open. 
 
 * Pyplusplus
 Download <a href="http://kent.dl.sourceforge.net/project/pygccxml/pyplusplus/pyplusplus-1.0/pyplusplus-1.0.0.zip">Pyplusplus</a>.
