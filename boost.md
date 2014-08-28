@@ -8,4 +8,3 @@ After the end, move the directory `lib` from `boost_1_39_0\stage to boost_1_39_0
 Before install wxWidgets, put the path for boost in your windows environment:
 Open Configuration panel, System and security, System, advanced system parameters, environment variables and in the list for your own account, create a new variable with variable name = `BOOST` and variable value = `C:\path_to_boost`. Click Ok as long as the windows are still open.
 
-<a href="https://github.com/Ifsttar/I-Simpa/wiki/wxWidgets">Next step</a>
