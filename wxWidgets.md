@@ -1,4 +1,4 @@
-To install wxWidgets you will need first to get <a href="https://wiki.wxwidgets.org/Installing_MinGW_under_Windows">MinGW</a>. In the Manager page select the Basic setup and in the list display check : 
+To install wxWidgets you will need first to get <a href="http://sourceforge.net/projects/mingw/files/Installer/mingw-get-setup.exe/download">MinGW</a>. In the Manager page select the Basic setup and in the list display check : 
 * mingw-base
 * gcc-g++
 * msys-base
