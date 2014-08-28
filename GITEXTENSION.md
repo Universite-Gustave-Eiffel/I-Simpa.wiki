@@ -22,4 +22,4 @@ You could have some information about all commands that allow Git by writing "gi
 If you wish to find more information you could also watch <a href="http://www.siteground.com/tutorials/git/commands.htm">this</a>.
 
 
-<a href="https://github.com/Ifsttar/I-Simpa/wiki/boost">Next step</a>
+<a href="https://github.com/Ifsttar/I-Simpa/blob/master/Docs/Building.md">Next step</a>
