@@ -21,5 +21,8 @@ You could have some information about all commands that allow Git by writing "gi
 
 If you wish to find more information you could also watch <a href="http://www.siteground.com/tutorials/git/commands.htm">this</a>.
 
+* Clone the repository:
+
+    git clone https://github.com/Ifsttar/I-Simpa.git
 
 <a href="https://github.com/Ifsttar/I-Simpa/blob/master/Docs/Building.md">Next step</a>
