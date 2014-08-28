@@ -25,4 +25,4 @@ If you wish to find more information you could also watch <a href="http://www.si
 
     git clone https://github.com/Ifsttar/I-Simpa.git
 
-<a href="https://github.com/Ifsttar/I-Simpa/blob/master/Docs/Building.md">Next step</a>
+<a href="https://github.com/Ifsttar/I-Simpa/wiki/wxWidgets">Next step</a>
