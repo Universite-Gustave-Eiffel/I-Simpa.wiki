@@ -19,4 +19,4 @@ If an error "`missing setup.h`" is generated, build the solution again.
 
 If you experience problem with wxWidgets 2.9.0, you can use <a href="https://sourceforge.net/projects/wxwindows/files/wxAll/2.9.1/wxWidgets-2.9.1.zip/download">wxWidgets 2.9.1</a> and follow the same procedure. During wxWidgets 2.9.1 compilation you can have the following error: `fatal error C1189: #error : TR1 not fully supported`. If this case, open the file `\wxWidgets-2.9.1\include\wx\defs.h` and comment the lines `#ifndef HAVE_TR1_TYPE_TRAITS...#endif` (5 lines).
 
-<a href="https://github.com/Ifsttar/I-Simpa/wiki/python">Next step</a>
+<a href="https://github.com/Ifsttar/I-Simpa/wiki/python">Next step</a> | <a href="https://github.com/Ifsttar/I-Simpa/blob/master/Docs/Building.md">Return to the Building page</a>
