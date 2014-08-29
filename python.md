@@ -34,4 +34,4 @@ You will need 3 more libraries, part of Python:
 
    * It should add a `snakefood` folder to `Python26\Lib\site-pakages`.
 
-<a href="https://www.github.com/Ifsttar/I-Simpa/wiki/Opcode">Next step</a>
+<a href="https://github.com/Ifsttar/I-Simpa/blob/master/Docs/Building.md">Return to the Building page</a>
