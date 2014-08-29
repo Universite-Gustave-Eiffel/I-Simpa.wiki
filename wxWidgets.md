@@ -5,7 +5,7 @@ To install wxWidgets you will need first to get <a href="http://sourceforge.net/
 
 And run "Apply changes"
 
-After that you could download <a href="https://sourceforge.net/projects/wxwindows/files/2.9.0/wxWidgets-2.9.0.zip/download">wxWidgets</a> and extract it in your isimpa_lib directory. But don't forget to write "wxWidgets-2.9.0" in the destionation path.
+After that you could download <a href="https://sourceforge.net/projects/wxwindows/files/wxAll/2.9.0/wxWidgets-2.9.0.zip/download">wxWidgets</a> and extract it in your isimpa_lib directory. But don't forget to write "wxWidgets-2.9.0" in the destionation path.
 
 As Boost, put wxWidgets path in your environment variables, with the variable name ="WXWIN" and variable value ="C:\path_to_wxWidgets".
 
