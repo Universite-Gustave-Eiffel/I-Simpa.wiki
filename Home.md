@@ -1,6 +1,6 @@
 <IMG SRC="https://github.com/Ifsttar/I-Simpa/wiki/images/I-Simpa-logo.jpg" WIDTH=500 ALT="I-Simpa logo" TITLE="I-Simpa logo">
 
-[[/images/I-Simpa-logo.jpg]]
+[[/images/I-Simpa-logo.jpg|width=500px]]
 
 * for **more information** on I-Simpa, [visit the offical I-Simpa website](http://i-simpa.ifsttar.fr).
 * for **building I-Simpa** from the source code, follows the [instructions](https://github.com/Ifsttar/I-Simpa/blob/master/Docs/Building.md)
