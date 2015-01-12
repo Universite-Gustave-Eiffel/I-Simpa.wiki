@@ -7,11 +7,14 @@
 
 # I-Simpa User Guide
 
-This wiki is the official I-Simpa User Guide, including the SPPS and the TCR numerical codes (embedded in the I-Simpa installation). Note that some illustrations may referred to previous versions of I-Simpa.
+This wiki is the official I-Simpa User Guide, including the SPPS and the TCR numerical codes (embedded in the I-Simpa installation).
+
+- Note that some illustrations may referred to previous versions of I-Simpa.
+- The guide is currently not complete. Additions are underway
 
 ## Quick navigation
 
 | Setup | Description | Thematics | Tutorials |
-| ------------- | ----------- |
-| [Install](Installation) <br> [Uninstall](Uninstallation)<br> [Update](Update)| [Interface](Interface)<br>[Menus](Menus)<br>[Tool Bars](Tool-Bars)<br>['Project' windows](Project-window)<br>['Properties' windows](Properties-windows)<br>['Console' windows](Console-windows)|[Scene configuration](Scene-configuration)<br>[Calculation configuration](Calculation-configuration)<br>[Visualization of results](Visualization-of-results)|[Study of teaching room](wiki/Study-of-teaching-room)<br>[Study of a concert hall](Study-of-a-concert-hall)<br>[Study of an industrial hall](Study-of-an-industrial-hall)<br>[Scripting examples](Scripting-examples)|
+| ------------- | ----------- | ------------- | ----------- |
+| - [Install](Installation)<br> -  [Uninstall](Uninstallation)<br> - [Update](Update)<br> <br> <br> <br>| - [Interface](Interface)<br>- [Menus](Menus)<br>- [Tool Bars](Tool-Bars)<br>- ['Project' windows](Project-window)<br>- ['Properties' windows](Properties-windows)<br>- ['Console' windows](Console-windows)|- [Scene configuration](Scene-configuration)<br>- [Calculation configuration](Calculation-configuration)<br>- [Visualization of results](Visualization-of-results)<br> <br> <br> <br>|- [Study of teaching room](wiki/Study-of-teaching-room)<br>- [Study of a concert hall](Study-of-a-concert-hall)<br>- [Study of an industrial hall](Study-of-an-industrial-hall)<br>- [Scripting examples](Scripting-examples)<br> <br> <br>|
 
