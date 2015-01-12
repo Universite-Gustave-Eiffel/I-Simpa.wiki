@@ -1,4 +1,4 @@
-<IMG SRC="http://i-simpa.ifsttar.fr/typo3temp/pics/b06522ab44.jpg" WIDTH=500 ALT="I-Simpa logo" TITLE="I-Simpa logo">
+<IMG SRC="images/I-Simpa-logo.jpg" WIDTH=500 ALT="I-Simpa logo" TITLE="I-Simpa logo">
 
 * for **more information** on I-Simpa, [visit the offical I-Simpa website](http://i-simpa.ifsttar.fr).
 * for **building I-Simpa** from the source code, follows the [instructions](https://github.com/Ifsttar/I-Simpa/blob/master/Docs/Building.md)
@@ -29,7 +29,7 @@ The main concepts of I-Simpa are:
 
 
 ## Interface description
-* [Basic description](https://github.com/Ifsttar/I-Simpa/wiki/Basic-description)
+* [Basic description](Basic-description)
 * Menus
     * [Menu 'File'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-%27file%27)
     * [Menu 'Edition'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-Edition)
