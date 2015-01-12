@@ -1,4 +1,3 @@
-<IMG SRC="https://github.com/Ifsttar/I-Simpa/wiki/images/I-Simpa-logo.jpg" WIDTH=500 ALT="I-Simpa logo" TITLE="I-Simpa logo">
 
 [[/images/I-Simpa-logo.jpg|width=500px]]
 
