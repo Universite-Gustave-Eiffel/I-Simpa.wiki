@@ -1,1 +1,1 @@
-Home | Setup | Description | Thematics | Tutorial | Copyright © 2015 Ifsttar
+[Home](Home) | [Setup](Setup) | [Description](Description) | [Thematics](Thematics) | [Tutorial](Tutorial) | Copyright © 2015 Ifsttar
