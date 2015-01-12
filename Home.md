@@ -11,37 +11,7 @@ This wiki is the official I-Simpa User Guide, including the SPPS and the TCR num
 
 ## Quick navigation
 
-
-
-## Interface description
-* [Basic description](Basic-description)
-* Menus
-    * [Menu 'File'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-%27file%27)
-    * [Menu 'Edition'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-Edition)
-    * [Menu 'Animation'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-Animation)
-    * [Menu 'Tools'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-Tools)
-    * [Menu 'View'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-View)
-    * [Menu 'Windows'](https://github.com/Ifsttar/I-Simpa/wiki/Menu-Windows)
-    * Menu 'Help'
-* [Tool bars](https://github.com/Ifsttar/I-Simpa/wiki/Tool-bars)
-* 'Project' window
-    * [Principle, definitions and common functionalities](https://github.com/Ifsttar/I-Simpa/wiki/Principle-definitions-and-common-functionalities)
-    * [Tab 'Scene'](https://github.com/Ifsttar/I-Simpa/wiki/Tab-Scene)
-    * Tab 'Calculation'
-    * Tab 'results'
-* 'Properties' window
-* 'Console' window
-
-## Thematics
-
-* Scene configuration
-* Calculation configuration
-* Visualization of results
-
-## Tutorials
-
-* [Study of teaching room](https://github.com/Ifsttar/I-Simpa/wiki/Study-of-teaching-room)
-* Study of a concert Hall
-* Study of an industrial hall
-* Scripting examples
+| Setup | Description | Thematics | Tutorials |
+| ------------- | ----------- |
+| [Install](Installation) <br> [Uninstall](Uninstallation)<br> [Update](Update)| [Interface](Interface)<br>[Menus](Menus)<br>[Tool Bars](Tool-Bars)<br>['Project' windows](Project-window)<br>['Properties' windows](Properties-windows)<br>['Console' windows](Console-windows)|[Scene configuration](Scene-configuration)<br>[Calculation configuration](Calculation-configuration)<br>[Visualization of results](Visualization-of-results)|[Study of teaching room](wiki/Study-of-teaching-room)<br>[Study of a concert hall](Study-of-a-concert-hall)<br>[Study of an industrial hall](Study-of-an-industrial-hall)<br>[Scripting examples](Scripting-examples)|
 
