@@ -1,5 +1,4 @@
 ##### Follow this procedure for the first installation and for a full re-installation:
-
 - **Download I-Simpa** from the web site [http://i-simpa.ifsttar.fr](http://i-simpa.ifsttar.fr "I-Simpa official website")
 - **Execute** the installation file
 - **Select the language** of installation (language can be changed within I-Simpa)

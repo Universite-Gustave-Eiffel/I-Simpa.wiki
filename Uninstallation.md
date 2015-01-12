@@ -1,6 +1,6 @@
 #### Follow this procedure in order to remove I-Simpa from the system.
 
-By removing I-Simpa, you will remove all the installation folder (including all files and all subfolders). If you have have modified or installed new files (scripts, graphics, data…), if necessary, please backup all files before removing I-Simpa.
+*By removing I-Simpa, you will remove all the installation folder (including all files and all subfolders). If you have have modified or installed new files (scripts, graphics, data…), if necessary, please backup all files before removing I-Simpa.*
 
 
 - **Select the uninstall** tool in the start menu of I-Simpa
