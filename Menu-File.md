@@ -1,5 +1,3 @@
-[[/images/I-Simpa-logo.jpg|width=500px]]
-
 ##'New project'
 Create a new project (empty project)
 
@@ -36,8 +34,6 @@ This option able to create a rectangular scene. This is the simple way to create
 
 > :information_source: Using the built-in option for creating a rectangular geometry, each main face of the geometry (i.e. there are 6 main faces), is split into 2 triangular face elements. This mean that, when defining the acoustical material for each face, you will only have the possibility to affect two different materials for each main face (one on each triangular face). Most of times, users will consider on single material for each main face (i.e. affecting the same material for both triangular face elements of a main face). If users need to define different material for each mean face (a door, a window, a part of a wall...), it is necessary to create the geometry with a CAD software (see 'Import new scene' above), will all needed part of a main surface.
 
-----
-
 ##'Save project'
 Save the current project with the current filename.
 
@@ -47,12 +43,8 @@ Save the current project with a new/given filename.
 ##'Save copy of project'
 Save the current project with a new filename, by default, in the same folder as the original project.
 
-----
-
 ##'Recent projects'
 Show the more recent projects. Load a project by selecting the file in the list.
-
-----
 
 ##'Settings'
 
@@ -89,7 +81,6 @@ Defines the options of the interface:
 Open a dialog box for selecting the interface langague.
 > :information_source: I-Simpa must be restarted in order to apply the selected language.
 
-----
 
 ##'Exit'
 Exit I-Simpa.

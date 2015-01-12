@@ -5,14 +5,15 @@
 * for **building I-Simpa** from the source code, follows the [instructions](https://github.com/Ifsttar/I-Simpa/blob/master/Docs/Building.md)
 * for **contacting the development team** uses the email <i-simpa@ifsttar.fr>
 
-# I-Simpa User Guide
+## I-Simpa User Guide
 
 This wiki is the **official I-Simpa User Guide**, including the SPPS and the TCR numerical codes (embedded within the I-Simpa software).
 
 - Note that some illustrations may referred to previous versions of I-Simpa.
 - The guide is currently not complete. Additions are underway.
 - Some translations may have been changed.
-- If you observe some mistake or errors, please contact us at <i-simpa@ifsttar.fr>.
+- If you observe some mistaked or errors, please contact us at <i-simpa@ifsttar.fr>.
+
 
 - :warning: symbol refers to a very important information
 - :information_source: symbol refers to a useful information

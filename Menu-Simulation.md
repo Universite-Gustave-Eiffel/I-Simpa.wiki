@@ -10,4 +10,4 @@ Stop an animation within I-Simpa (see also Toolbar 'Animation'). This is functio
 ##'Meshing'
 Generates a meshing within I-Simpa using the mesh generator TetGen ([http://wias-berlin.de/software/tetgen/](http://wias-berlin.de/software/tetgen/)), using the default meshing parameters.
 
-> This option is functional only if the 3D geometry is 'compatible' (see [Import options](Import-options)).
+> :information_source: This option is functional only if the 3D geometry is 'compatible' (see [Import options](Import-options)).

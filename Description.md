@@ -1,10 +1,10 @@
 The graphic user interface (GUI) is composed by the following components:
 
-- a [**menu bar**](Menus) on the main window
-- several independent [Tool Bars](Tool-Bars) (dock/undock)
-- a [**'Project' window**](Project-window) (dock/undock), with three tabs 'Scene', 'Calculation', 'Results” (tabs can be re-ordered within the windows)
-- a [**'Properties' window**](Properties-window) (dock/undock)
-- a [**'Console' window**](Console-window) (dock/undock) with two tabs 'Message' and 'Python' (tabs can be re-ordered within the windows)
+- a **menu bar** (['File'](Menu_File), ['Edition'](Menu_Edition), ['Simulation'](Menu_Simulation), ['View'](View), ['Windows'](Windows), ['Help'](Help)) on the main window
+- several independent [**Tool Bars**](Tool-Bars) (dockable/undockable)
+- a [**'Project' window**](Project-window) (dockable/undockable), with three tabs 'Scene', 'Calculation', 'Results” (tabs can be re-ordered within the windows)
+- a [**'Properties' window**](Properties-window) (dockable/undockable)
+- a [**'Console' window**](Console-window) (dockable/undockable) with two tabs 'Message' and 'Python' (tabs can be re-ordered within the windows)
 - a [**main window**](Mai-window) with the 3D view (tip the 3D view can moved from the main window)
 
 Windows properties:
