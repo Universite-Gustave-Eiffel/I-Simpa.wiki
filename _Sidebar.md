@@ -13,9 +13,15 @@
      * [Menu 'Help'](Menu-Help)
   * [Tool Bars](Tool-Bars)
   * ['Project' window](Project-window)
+     *  ['Scene' tab](Scene_tab)
+     *  ['Calculation' tab](Calculation-tab)
+     *  ['Results' tab](Results-tab)
   * ['Properties' window](Properties-window)
   * ['Console' windows](Console-window)
 * Thematics
+  * Basic procedures
+     * [Create diagrams](Create-diagrams)
+     * [Spectrum definition](Spectrum-definition)
   * [Scene configuration](Scene-configuration)
   * [Calculation configuration](Calculation-configuration)
   * [Visualization of results](Visualization-of-results)

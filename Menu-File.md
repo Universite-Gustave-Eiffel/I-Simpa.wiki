@@ -1,6 +1,6 @@
 | Menu 'File' ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/menu_file.png)) |
 |--------|
-|   [[/images/interface/menu_file.w.200.png]]     |  |
+|   [[/images/interface/menu_file.w.200.png]]     |
 
 ##'New project'
 Create a new project (empty project)

@@ -13,7 +13,7 @@
 
 ## Toolbar 'View/Camera' (see also [Menu 'View'](Menu-View))
 
-| Toolbar 'Project' ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/toolbar_camera.png)) |
+| Toolbar 'Camera' ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/toolbar_camera.png)) |
 |--------|
 |   [[/images/interface/toolbar_camera.w.260.png]]     |
 
@@ -28,7 +28,7 @@
 
 ## Toolbar 'Meshing'
 
-| Toolbar 'Project' ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/toolbar_meshing.png)) |
+| Toolbar 'Meshing' ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/toolbar_meshing.png)) |
 |--------|
 |   [[/images/interface/toolbar_meshing.w.400.png]]     |
 
@@ -38,7 +38,7 @@
 
 ## Toolbar 'Selection'
 
-| Toolbar 'Project' ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/toolbar_selection.png)) |
+| Toolbar 'Selection' ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/toolbar_selection.png)) |
 |--------|
 |   [[/images/interface/toolbar_selection.w.140.png]]     |
 
@@ -51,7 +51,7 @@
 
 ## Toolbar 'Simulation' (see also [Menu 'Simulation'](Menu-Simulation))
 
-| Toolbar 'Project' ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/toolbar_simulation.png)) |
+| Toolbar 'Simulation' ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/toolbar_simulation.png)) |
 |--------|
 |   [[/images/interface/toolbar_simulation.w.260.png]]     |
 
