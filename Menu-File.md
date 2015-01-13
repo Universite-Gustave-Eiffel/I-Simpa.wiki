@@ -89,4 +89,4 @@ Open a dialog box for selecting the interface langague.
 ##'Exit'
 Exit I-Simpa.
 
-> When launching I-Simpa, the last project (if available) will be load automatically.
+> When starting I-Simpa, the last project (if available) will be loaded automatically.

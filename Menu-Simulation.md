@@ -1,3 +1,7 @@
+| Menu 'Simulation' ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/menu_simulation.png)) |
+|--------|
+|   [[/images/interface/menu_simulation.w.200.png]]     |
+
 ##'Play'
 Play an animation within I-Simpa (see also Toolbar 'Animation'). This is functional only if compatible data have been loaded.
 

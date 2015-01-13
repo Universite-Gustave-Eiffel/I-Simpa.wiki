@@ -1,3 +1,7 @@
+| Menu 'View' ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/menu_view.png)) |
+|--------|
+|   [[/images/interface/menu_view.w.400.png]]     |
+
 This menu propose several dusplay modes for the 3D view of the geometry.
 
 ## 'Face'

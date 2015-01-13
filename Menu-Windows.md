@@ -1,3 +1,7 @@
+| Menu 'Windows' ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/menu_windows.png)) |
+|--------|
+|   [[/images/interface/menu_windows.w.400.png]]     |
+
 ##'Reinitialize interface'
 Restore the default configuration of the interface.
 

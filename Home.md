@@ -10,6 +10,7 @@
 This wiki is the **official I-Simpa User Guide**, including the SPPS and the TCR numerical codes (embedded within the I-Simpa software).
 
 - Note that some illustrations may referred to previous versions of I-Simpa.
+- Some texts in I-Simpa interface screenshots may have changed.
 - **The guide is currently not complete. Additions are underway.**
 - Some translations may have been changed.
 - If you observe some mistaked or errors, please contact us at <i-simpa@ifsttar.fr>.
