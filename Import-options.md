@@ -7,7 +7,7 @@ Indeed, due to the sensitivity of some numerical codes within I-Simpa in regards
 
 > :high_brightness: Please note, that research works on the sound field modelling in room acoustics, have shown that it is preferable to use a simple geometry with a good evaluation of the acoustical properties of surface materials, instead of a complicated geometry. In other word, if you need to build an approximate geometry, you don't need to choose a high level of approximation.
 
-> :warning: Depending of the chosen options and the size of the volume, the 'Average model remesh' can require large computational times.
+> :warning: Depending of the chosen options and the size of the volume, the 'Average model remesh' option can require large computational times.
 
 The realization of the approximate model is based on the marching cube technique, and will try to propose a model as close as possible from the original one. When choosing the **'Average model remesh'** options, two dialog boxes will be successively proposed:
 	

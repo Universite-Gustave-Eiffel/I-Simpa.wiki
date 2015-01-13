@@ -1,6 +1,6 @@
 The graphic user interface (GUI) is composed by the following components:
 
-- a **menu bar** (['File'](Menu_File), ['Edition'](Menu_Edition), ['Simulation'](Menu_Simulation), ['View'](View), ['Windows'](Windows), ['Help'](Help)) on the main window
+- a **menu bar** (['File'](Menu-File), ['Edition'](Menu-Edition), ['Simulation'](Menu-Simulation), ['View'](Menu-View), ['Windows'](Menu-Windows), ['Help'](Menu-Help)) on the main window
 - several independent [**Tool Bars**](Tool-Bars) (dockable/undockable)
 - a [**'Project' window**](Project-window) (dockable/undockable), with three tabs 'Scene', 'Calculation', 'Results” (tabs can be re-ordered within the windows)
 - a [**'Properties' window**](Properties-window) (dockable/undockable)

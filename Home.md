@@ -10,13 +10,13 @@
 This wiki is the **official I-Simpa User Guide**, including the SPPS and the TCR numerical codes (embedded within the I-Simpa software).
 
 - Note that some illustrations may referred to previous versions of I-Simpa.
-- The guide is currently not complete. Additions are underway.
+- **The guide is currently not complete. Additions are underway.**
 - Some translations may have been changed.
 - If you observe some mistaked or errors, please contact us at <i-simpa@ifsttar.fr>.
 
-
-- :warning: symbol refers to a very important information
-- :information_source: symbol refers to a useful information
+Notes:
+- :warning: symbol refers to very important information
+- :information_source: symbol refers to useful information
 - :high_brightness: symbol refers to a tip
 
 ## Quick navigation

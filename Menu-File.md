@@ -1,3 +1,7 @@
+| Menu 'File' ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/menu_file.png)) |
+|--------|
+|   [[/images/interface/menu_file.w.200.png]]     |  |
+
 ##'New project'
 Create a new project (empty project)
 
@@ -9,7 +13,7 @@ Import a new 3D geometry in the existing project. Some [import options](Import-o
 
 tip Except the geometry, all data (sources, receivers, materials…) of the current project are unchanged. You can use this option if you want to keep all current data, and just import a new geometry. If you want to remove all data, you need to create a new project.
 
-> :information_source: Numerical codes within I-Simpa (like SPPS) are very sensitive to the quality of the import geometry. Although I-Simpa can correct some defaults during importation of a geometry, it is recommended to pay a particular attention to the creation of the geometry. [Read the recommandations here](Import-file-recommandations)
+> :information_source: Numerical codes within I-Simpa (like SPPS) are very sensitive to the quality of the import geometry. Although I-Simpa can correct some defaults during importation of a geometry, it is recommended to pay a particular attention to the creation of the geometry. [Read the recommandations here.](Import-file-recommandations)
 
 ### Import file formats:
 * .3DS ([http://en.wikipedia.org/wiki/.3ds](http://en.wikipedia.org/wiki/.3ds)): keep all surface groups and texture;
