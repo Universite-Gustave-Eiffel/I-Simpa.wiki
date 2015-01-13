@@ -15,6 +15,10 @@
   * ['Project' window](Project-window)
      *  ['Scene' tab](Scene-tab)
         * ['Data' tree](Data-tree)
+            * [Fitting zones](Fitting-zones)
+            * [Sound sources](Sound-sources)
+            * [Punctual receivers](Punctual-receivers)
+            * [Surface receivers](Surface-receivers)
         * 'Project tree'
      *  'Calculation' tab
      *  'Results' tab

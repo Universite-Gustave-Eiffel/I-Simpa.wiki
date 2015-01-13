@@ -10,4 +10,4 @@ In the [**'Project'** tree](project-tree) of the **'Project'** window, user defi
 
 | **'Data' tree** ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/tree_project_scene_project.png)) |  **'Project' tree** ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/tree_project_scene_data.png)) |
 |--------|--------|
-|   [[/images/interface/tree_project_scene_project.w.205.png]]     |   [[/images/interface/tree_project_scene_data.w.200.png]]     |
+|   [[/images/interface/tree_project_scene_project.w.200.png]]     |   [[/images/interface/tree_project_scene_data.w.200.png]]     |

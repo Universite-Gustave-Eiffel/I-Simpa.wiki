@@ -61,7 +61,7 @@ In I-Simpa, spectrum are used either for punctual receivers (element **'Backgrou
 
 > :high_brightness: the **'Attenuation'** value can be useful to simulate an attenuation device on the source, without changing the source spectrum, just by adjusting the attenuation in global or in frequency band.
 
-> :warning: a global attenuation of 0 dB will apply an uniform attenuation of -14.31 dB for each frequency band. In you do not want to take an attenuation into account, the attenuation must be set to 0 dB for each frequency band.
+> :warning: A global attenuation of 0 dB will apply an uniform attenuation of -14.31 dB for each frequency band. In you do not want to take an attenuation into account, the attenuation must be set to 0 dB for each frequency band.
 
 ######For receivers, the spectrum is defined in the properties of the element **'Background noise'** of the punctual receiver (in the **'Punctual receivers'** folder of the **'Data' tree**):
 
