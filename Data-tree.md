@@ -23,17 +23,19 @@ The definition of several **'Surface'** elements (such as a group of surfaces, a
    - User can used the CTRL key mode for a multiple non-successive selection of faces.
    - User can used the SHIFT key mode for a selection of successive faces.
 
-| Root surface contextual menu | Surface folder contextual menu  | Face element contextual menu |
-|--------|--------|--------|
-|   [[/images/interface/contextual_menu_surface_root]]     |   [[/images/interface/contextual_menu_surface_group]]     | [[/images/interface/contextual_menu_surface_element]]     |
-
 ### Face options
 
 Depending on the folder that contents a surface, the contextual menu associated to a surface group or a single face, can propose the following options:
 
-* **'Copy'**/**'Paste'**/**'Delete'**;
-* **'Empty'**: empties the group surface (folder);
+* **'Copy'**/**'Paste'**/**'Delete'**; Copy/Paste/Delete a group or a surface;
+* ** Add a group**: creates a new group;
+* **'Rename'**: renames a surface group;
+* **'Empty'**: empties the surface group;
 * **'Invert face normal'**: changes the orientation of the face normal. This can useful if several faces are not correctly oriented;
 * **'Move to a new face group'**: creates a new group and put it the selected faces;
 * **'Move to an existing face group'**: move (or copy) the face to an existing surface group (its opens a Dialog box, and users have to select the name the group);
 * **'Properties'**: displays properties of the faces (the **'Surface area (m²)'** is given).
+
+| Root surface contextual menu | Surface folder contextual menu  | Face element contextual menu |
+|--------|--------|--------|
+|   [[/images/interface/contextual_menu_surface_root.png]]     |   [[/images/interface/contextual_menu_surface_group.png]]     | [[/images/interface/contextual_menu_surface_element.png]]     |

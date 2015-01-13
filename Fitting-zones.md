@@ -1,11 +1,12 @@
-## Fitting zone
+## Fitting zones
 
-The element **'Fitting zone'** allows to define one or more volume of the geometry that contains scattering objects, producing acoustics diffusion. This phenomenon can have an important effect on the sound level distribution, as well as on other acoustical parameters (like reverberation time), in room such as in industrial hall, with many objects on the floor. Most of time, the diffusion process is modelled using the concept of **mean free path** (noted Lambda or λ [m]) with **a statistical approach** 'defined by a **diffusion law**). On the same time, **acoustical absorption** (noted Alpha or α, between 0 and 1) can also occurred on the scattering object.
+The element **'Fitting zone'** allows to define one or more volumes of the geometry that contain scattering objects, producing acoustics diffusion. This phenomenon can have an important effect on the sound level distribution, as well as on other acoustical parameters (like reverberation time), in rooms such as in industrial hall, with many objects on the floor.
+
+Most of time, the diffusion process is modelled using the concept of **mean free path** (noted Lambda or λ [m]) with **a statistical approach** defined by a **diffusion law**). On the same time, **acoustical absorption** (noted Alpha or α, between 0 and 1) can also occurred on the scattering object.
 
 Within I-Simpa, the diffusion in a fitting zone, can be defined using two methods (right click on the folder **'Fitting zone'** and **Select** the option in the contextual menu):
-
-1. by creating **rectangular volume** in the 3D scene (**'Define rectangular fitted zone'**) and by setting the diffusion parameters in these zones;
-2. by **detecting one or more volumes** in the 3D scene (**'Define scene fitted zone'**) and by setting the diffusion parameters in these zones.
+* by creating a **rectangular volume** in the 3D scene (**'Define rectangular fitted zone'**) and by setting the diffusion parameters in the corresponding zone;
+* by **detecting one or more volumes** in the 3D scene (**'Define scene fitted zone'**) and by setting the diffusion parameters in the corresponding zones.
 
 ### Rectangular fitting zone
 
@@ -25,7 +26,7 @@ The rectangular fitting zone is defined by the following parameters:
 
 ### Scene fitting zone
 
-The fitting zone can also be created using the CAD software, as a closed volume (i.e. a scene fitting zone) with a complex shape (not rectangular). Within I-Simpa, users can then defined such volumes as fitting zones, following two ways:
+The fitting zone can also be created using the CAD software, as a closed volume (*i.e.* a scene fitting zone) with a complex shape (not rectangular). Within I-Simpa, users can then defined such volumes as fitting zones, following two ways:
 
 1. Automatically: users can used the element **'Volumes'** to automatically detect all possible closed volume in the 3D geometry, and then to convert each one as a fitting zone (see the description of the element **'Volumes'**)
 2. By hand: by selecting by hand all the faces around a given volume and a point inside the volume.
