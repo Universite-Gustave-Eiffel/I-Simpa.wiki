@@ -13,20 +13,22 @@
      * [Menu 'Help'](Menu-Help)
   * [Tool Bars](Tool-Bars)
   * ['Project' window](Project-window)
-     *  ['Scene' tab](Scene_tab)
-     *  ['Calculation' tab](Calculation-tab)
-     *  ['Results' tab](Results-tab)
+     *  ['Scene' tab](Scene-tab)
+        * ['Data' tree](Data-tree)
+        * 'Project tree'
+     *  'Calculation' tab
+     *  'Results' tab
   * ['Properties' window](Properties-window)
   * ['Console' windows](Console-window)
 * Thematics
   * Basic procedures
      * [Create diagrams](Create-diagrams)
      * [Spectrum definition](Spectrum-definition)
-  * [Scene configuration](Scene-configuration)
-  * [Calculation configuration](Calculation-configuration)
-  * [Visualization of results](Visualization-of-results)
+  * Scene configuration
+  * Calculation configuration
+  * Visualization of results
 * Tutorials
-  * [Study of teaching room](wiki/Study-of-teaching-room)
-  * [Study of a concert hall](Study-of-a-concert-hall)
-  * [Study of an industrial hall](Study-of-an-industrial-hall)
-  * [Scripting examples](Scripting-examples)
+  * Study of teaching room
+  * Study of a concert hall
+  * Study of an industrial hall
+  * Scripting examples
