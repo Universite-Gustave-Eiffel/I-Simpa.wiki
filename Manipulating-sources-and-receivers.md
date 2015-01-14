@@ -15,7 +15,7 @@ Below, an example of rotation of a receivers grid in a plane XY, with **'Rotatio
 
 | Original position ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/manipulating_receivers_rotation_example_1.png)) | Position after rotation ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/manipulating_receivers_rotation_example_2.png)) |
 |--------|--------|
-|   [[/images/interface/manipulating_receivers_rotation_example_1.w.300.png]]     |  [[/images/interface/manipulating_receivers_rotation_example_2.w.300png]] |
+|   [[/images/interface/manipulating_receivers_rotation_example_1.w.300.png]]     |  [[/images/interface/manipulating_receivers_rotation_example_2.w.300.png]] |
 
 ## Translate a group of sources/receivers
 
@@ -31,7 +31,7 @@ Below, an example of a translation of a receivers grid, in the direction [3.,0.,
 
 | Original position ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/manipulating_receivers_translation_example_1.png)) | Position after rotation ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/manipulating_receivers_translation_example_2.png)) |
 |--------|--------|
-|   [[/images/interface/manipulating_receivers_translation_example_1.w.300.png]]     |  [[/images/interface/manipulating_receivers_translation_example_2.w.300png]] |
+|   [[/images/interface/manipulating_receivers_translation_example_1.w.300.png]]     |  [[/images/interface/manipulating_receivers_translation_example_2.w.300.png]] |
 
 ## Create a grid of receivers
 
@@ -48,7 +48,7 @@ Example 2: **'Step (line)'**=[0,1.5,0], **'Step (row)'**=[0.5,0.5,0], **'Number 
 
 | Example 1 ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/manipulating_receivers_grid_example_1.png)) | Example 2 ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/manipulating_receivers_grid_example_2.png)) |
 |--------|--------|
-|   [[/images/interface/manipulating_receivers_grid_example_1.w.300.png]]     |  [[/images/interface/manipulating_receivers_grid_example_2.w.300png]] |
+|   [[/images/interface/manipulating_receivers_grid_example_1.w.300.png]]     |  [[/images/interface/manipulating_receivers_grid_example_2.w.300.png]] |
 
 ## Create a line of sound sources
 
