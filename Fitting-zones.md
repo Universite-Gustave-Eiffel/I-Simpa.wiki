@@ -31,6 +31,8 @@ The fitting zone can also be created using the CAD software, as a closed volume 
 1. Automatically: users can used the element **'Volumes'** to automatically detect all possible closed volume in the 3D geometry, and then to convert each one as a fitting zone (see the description of the element **'Volumes'**)
 2. By hand: by selecting by hand all the faces around a given volume and a point inside the volume.
 
+> :warning: The volume must be a closed space.
+
 The scene fitting zone is defined by the following parameters:
 
 * **'Acoustic parameters'**: defines the mean free path Lambda [m], the absorption Alpha (between 0 and 1) and the diffusion law, for each frequency band of interest;
@@ -43,4 +45,4 @@ The scene fitting zone is defined by the following parameters:
 * **'Properties'**: defines several option of the fitting zone:
     * **'Active fitting zone'**: enables/disables the fitting zone.
     * **'Description'**: defines a short description of the zone (for information).
-* **'Surface'**: defines a group of surfaces delimiting the volume.
+* **'Surface'**: defines a group of surfaces delimiting the volume. [The procedure for the face selection is presented here](Data-tree).

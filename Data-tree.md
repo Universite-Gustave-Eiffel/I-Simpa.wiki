@@ -34,7 +34,7 @@ Depending on the folder that contents a surface, the contextual menu associated 
 * **'Invert face normal'**: changes the orientation of the face normal. This can useful if several faces are not correctly oriented;
 * **'Move to a new face group'**: creates a new group and put it the selected faces;
 * **'Move to an existing face group'**: move (or copy) the face to an existing surface group (its opens a Dialog box, and users have to select the name the group);
-* **'Properties'**: displays properties of the faces (the **'Surface area (m²)'** is given).
+* **'Properties'**: displays properties of the faces (the total **'Surface area (m²)'** is still given).
 
 | Root surface contextual menu | Surface folder contextual menu  | Face element contextual menu |
 |--------|--------|--------|

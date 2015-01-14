@@ -43,10 +43,7 @@
 |   [[/images/interface/toolbar_selection.w.140.png]]     |
 
 * ![](https://raw.githubusercontent.com/Ifsttar/I-Simpa/master/currentRelease/Bitmaps/toolbar_tool_camera.png) Mode 'Camera': see [menu 'View'](Menu-View);
-* ![](https://raw.githubusercontent.com/Ifsttar/I-Simpa/master/currentRelease/Bitmaps/toolbar_tool_faceselection.png) Mode 'Face selection': enable the face selection with the pointer (selected faces are colored on the 3D view and on the 'Surfaces' group on the tree 'Data' of the window 'Project'):
-    * Select a face on the 3D view by clicking on the corresponding face;
-    * Select co-planar faces with a double click on one face;
-    * Select independent faces, using the Control Key (CTRL) and by selecting faces;
+* ![](https://raw.githubusercontent.com/Ifsttar/I-Simpa/master/currentRelease/Bitmaps/toolbar_tool_faceselection.png) Mode 'Face selection': enable the face selection with the pointer (selected faces are colored on the 3D view and on the 'Surfaces' group on the tree 'Data' of the window 'Project'). [The procedure for the face selection is presented here](Face-selection).
 * ![](https://raw.githubusercontent.com/Ifsttar/I-Simpa/master/currentRelease/Bitmaps/toolbar_tool_extractlvl.png) Mode 'Data extraction': enable to extract a value on a colormap, with the pointer. The corresponding data is displayed in the window 'Message'.
 
 ## Toolbar 'Simulation' (see also [Menu 'Simulation'](Menu-Simulation))
