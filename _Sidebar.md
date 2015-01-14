@@ -1,4 +1,5 @@
 [**Home**](https://github.com/Ifsttar/I-Simpa/wiki)
+
 **Setup**
 * [Install I-Simpa](Installation)
 * [Update I-Simpa](Update)
@@ -19,10 +20,10 @@
      * ['Data' tree](Data-tree)
        * [Fitting zones](Fitting-zones)
        * [Sound sources](Sound-sources)
-       * [Punctual receivers](Punctual-receivers)
+       * [Receivers](Punctual-receivers)
        * [Surface receivers](Surface-receivers)
        * [Scene surfaces](Scene-surfaces)
-     * 'Project tree'
+     * 'Project' tree
   *  'Calculation' tab
   *  'Results' tab
 * ['Properties' window](Properties-window)
@@ -30,6 +31,7 @@
 
 **Thematics**
 * Basic procedures
+   * [Manipulate sources/receivers](Manipulating-sources-and-receivers)
    * [Create diagrams](Create-diagrams)
    * [Spectrum definition](Spectrum-definition)
 * Scene configuration
