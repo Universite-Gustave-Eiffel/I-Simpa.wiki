@@ -24,6 +24,13 @@
        * [Surface receivers](Surface-receivers)
        * [Scene surfaces](Scene-surfaces)
      * 'Project' tree
+       * [Configuration](Configuration)
+       * [Display](Display)
+       * [Environment](Environment)
+       * [Information](Information)
+       * Project database
+          * Material
+          * Spectrum
   *  'Calculation' tab
   *  'Results' tab
 * ['Properties' window](Properties-window)

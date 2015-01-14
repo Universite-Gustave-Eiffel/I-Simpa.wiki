@@ -11,7 +11,7 @@ I-Simpa can automatically rotate a group of punctual receivers or sound sources.
 * **'Rotation center'**: center of the rotation (position (x,y,z) in [m]);
 * **'Rotation vector'**: axis of rotation (x,y,z) in [m].
 
-Below, an example of rotation of a receivers grid in a plane XY, with **'Rotation angle (degree)'**=45°, at center position **'Rotation center'**=[1.,1.,0.], around axis **'Rotation vector'**=[0.,0.,1.] :
+###### Example: Below, an example of rotation of a receivers grid in a plane XY, with **'Rotation angle (degree)'**=45°, at center position **'Rotation center'**=[1.,1.,0.], around axis **'Rotation vector'**=[0.,0.,1.] :
 
 | Original position ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/manipulating_receivers_rotation_example_1.png)) | Position after rotation ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/manipulating_receivers_rotation_example_2.png)) |
 |--------|--------|
@@ -27,7 +27,7 @@ I-Simpa can automatically translate of punctual receivers or sound sources. User
 
 * **'Direction (m)'**: define the direction (vector) of translation.
 
-Below, an example of a translation of a receivers grid, in the direction [3.,0.,0.]:
+###### Example: Below, an example of a translation of a receivers grid, in the direction [3.,0.,0.]:
 
 | Original position ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/manipulating_receivers_translation_example_1.png)) | Position after rotation ([zoom](https://github.com/Ifsttar/I-Simpa/wiki/images/interface/manipulating_receivers_translation_example_2.png)) |
 |--------|--------|
@@ -43,6 +43,7 @@ I-Simpa can creates automatically 2D grids of punctual receivers. Users have to 
 * **'Number of rows'**: define the number of rows (integer);
 * **'Start position (x,y,z)'**: define the starting position (x,y,z) of the grid.
 
+###### Examples: 
 Example 1: **'Step (line)'**=[0,1,0], **'Step (row)'**=[1,0,0], **'Number of lines'**=4, **'Number of rows'**=5;
 Example 2: **'Step (line)'**=[0,1.5,0], **'Step (row)'**=[0.5,0.5,0], **'Number of lines'**=4, **'Number of rows'**=5.
 
@@ -54,5 +55,5 @@ Example 2: **'Step (line)'**=[0,1.5,0], **'Step (row)'**=[0.5,0.5,0], **'Number 
 
 I-Simpa can automatically create a line of sound sources. Users have to specify:
 * **'Number of sound sources'**: define the number of sound source (integre);
-* **'Starting position [x,y,z] (m)'**: Position of the starting point of the line;
-* **'Step [x,y,z] (m)'**: spatial step of the line source (distance between 2 successive sources).
+* **'Starting position [x,y,z]  (m)'**: Position of the starting point of the line;
+* **'Step [x,y,z]  (m)'**: spatial step of the line source (distance between 2 successive sources).
