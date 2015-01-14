@@ -24,8 +24,8 @@ The contextual menu associated with surface receivers (by right clicking on the 
   * **'Description'**:Description: string to describe the surface receptor;
   * **'Enable'**: Enable/Disable the plane surface;
   * **'Resolution (m)'**: size of the grid element [m];
-* **'Vertex A'**: sets the coordinates (x, y, z) [m] of point A of the surface receiver;
-* **'Vertex B'**: sets the coordinates (x, y, z) [m] of point B of the cutting receiver;
-* **'Vertex C'**: sets the coordinates (x, y, z) [m] of point B of the cutting receiver.
+* **'Vertex A'**: set the coordinates (x, y, z) [m] of point A of the surface receiver;
+* **'Vertex B'**: set the coordinates (x, y, z) [m] of point B of the cutting receiver;
+* **'Vertex C'**: set the coordinates (x, y, z) [m] of point B of the cutting receiver.
 
 
