@@ -17,27 +17,31 @@
 * [Tool Bars](Tool-Bars)
 * ['Project' window](Project-window)
   *  ['Scene' tab](Scene-tab)
-     * ['Data' tree](Data-tree)
+     * 'Data' tree
        * [Fitting zones](Fitting-zones)
        * [Sound sources](Sound-sources)
        * [Receivers](Punctual-receivers)
        * [Surface receivers](Surface-receivers)
        * [Scene surfaces](Scene-surfaces)
      * 'Project' tree
-       * [Configuration](Configuration)
+       * [Project configuration](Project-Configuration)
        * [Display](Display)
        * [Environment](Environment)
        * [Information](Information)
        * Project database
-          * Material
-          * Spectrum
+          * [Material](Material)
+          * [Spectrum](Spectrum)
   *  'Calculation' tab
+       * SPPS code
+       * TCR code
   *  'Results' tab
 * ['Properties' window](Properties-window)
 * ['Console' windows](Console-window)
 
 **Thematics**
 * Basic procedures
+   * [Manipulate faces](Manipulate-face)
+   * [Define a position](Define-position)
    * [Manipulate sources/receivers](Manipulating-sources-and-receivers)
    * [Create diagrams](Create-diagrams)
    * [Spectrum definition](Spectrum-definition)

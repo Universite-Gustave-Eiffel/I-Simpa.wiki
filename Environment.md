@@ -2,7 +2,7 @@
 
 This element of the **'Project'** tree defines some useful environment data.
 
-> :warning: The use of these information depend on the calculation code. See the reference guide of the numerical code for more detail. The code can enable the calculation of the atmospheric absorption and of the meteorological effect (considerig a log_lin celerity gradient) with a ground description using the roughness parameters.
+> :warning: The use of these information depend on the calculation code. See the reference guide of the numerical code for more details. The code can enable the calculation of the atmospheric absorption and of the meteorological effect (considerig a log_lin celerity gradient) with a ground description using the roughness parameters.
 
 Property elements:
 * **'Atmospheric absorption - User defined'**: enable/disable the selection of the value of the atmospheric absorption.

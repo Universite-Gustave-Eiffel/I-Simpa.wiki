@@ -1,4 +1,4 @@
-## Configuration
+## Project configuration
 
 This element of the **'Project'** tree defines some useful information concerning the project. These element are not used for the calculation.
 

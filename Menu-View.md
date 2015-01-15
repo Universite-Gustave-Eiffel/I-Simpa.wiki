@@ -13,10 +13,11 @@ Show faces oriented inside the geometry. If all faces are well oriented, only th
 Hide all faces.
 
 ## 'Material color'
+
 ###'Original'
-Show faces with their original color/texture (i.e. following the CAD exportation)
+Show faces with their original color/texture (*i.e.* following the CAD exportation)
 ###'Material'
-Show faces with color associated with materials (i.e. following I-Simpa material assignation).
+Show faces with color associated with materials (*i.e.* following I-Simpa material assignation).
 
 ## 'Lines'
 ### 'All'

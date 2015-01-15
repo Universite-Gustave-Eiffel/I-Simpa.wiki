@@ -7,7 +7,7 @@
 * Spectrum are defined in the same way for receivers and sound sources
 * Spectrum are defined only within the **'Project database\Spectrum'** folder of the **'Project'** tree, in the **'Reference'** subfolder or in the **'User'** subfolder:
   * **'Reference'** spectrum can not be modified. This folder contains reference built-in spectrum.
-  * User creates its own spectrum in the **'User'** folder. Spectrum can be modified later if necessary.
+  * User can create spectrums in the **'User'** folder. Spectrum can be modified later if necessary.
 
 ##Definition
 ###Spectrum creation in the 'Project' tree
