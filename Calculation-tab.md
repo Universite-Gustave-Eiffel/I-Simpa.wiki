@@ -28,6 +28,9 @@ Some calculation codes may require a domain meshing (SPPS for example). I-Simpa 
 
 Within I-Simpa, TetGen can be paramatrized:
 * **'debugmode'**: Check/uncheck for activate the debug mode of TetGen;
+
+> :warning: With the debug mode, the meshing is not realized.
+
 * **'minratio'**: Defines the ratio between the radius of the sphere that would contain a mesh and the lenght of the mesh. This parameter could be useful in order to avoid long meshes;
 * **'userdefineparams'**: defines new parameters by replacing default parameters;
 * **'appendparams'**: Add parameters to the dafault parameters;

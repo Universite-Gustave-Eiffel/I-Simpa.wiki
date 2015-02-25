@@ -11,11 +11,11 @@ Property elements:
 * **'Meteorolical effect - Celerity gradient a_log'**: Value of the `a_log` paremeter of the log_lin profile celerity. The default value is function of the option given by the **'Meteorolical effect - Profile'**, but can be modified by the user.
 * **'Meteorolical effect - Celerity gradient b_lin'**: Value of the `b_lin` paremeter of the log_lin profile celerity. The default value is function of the option given by the **'Meteorolical effect - Profile'**, but can be modified by the user.
 * **'Meteorolical effect - Profile'**: log_lin gradient profile. By selecting one of the following options, it sets the **'Meteorolical effect - Celerity gradient a_log'** and **'Meteorolical effect - Celerity gradient b_lin'** parameters. However, these values can be modified by the user.
-    * **'Very favorable'**: `a_log`=+1, b_lin=+0.12;
-    * **'Favorable'**: `a_log`=+0.4, b_lin=+0.04;
-    * **'Homogenous'**: `a_log`=0, b_lin=0;
-    * **'Unfavorable'**: `a_log`=-0.4, b_lin=-0.04;
-    * **'Veryfavorable'**: `a_log`=-1, b_lin=-0.12.
+    * **'Very favorable'**: `a_log`=+1, `b_lin`=+0.12;
+    * **'Favorable'**: `a_log`=+0.4, `b_lin`=+0.04;
+    * **'Homogenous'**: `a_log`=0, `b_lin`=0;
+    * **'Unfavorable'**: `a_log`=-0.4, `b_lin`=-0.04;
+    * **'Veryfavorable'**: `a_log`=-1, `b_lin`=-0.12.
 * **'Relative humidity (%)'**: Relative humidity of air (%);
 * **'Roughness - z0 (m)'**: value of the ground roughness (m);
 * **'Roughness - Ground type (m)'**: Define the ground type. By selecting one of the following options, it sets the **'Roughness - z0 (m)'** parameter. However, this value can be modified by the user.
