@@ -1,7 +1,0 @@
-site_name: I-Simpa user manual
-pages:
-- ['index.md', 'Home']
-- ['Installation.md', 'Setup', 'Installation']
-- ['Update.md', 'Setup', 'Update']
-- ['Uninstallation.md', 'Setup', 'Uninstallation']
-theme: readthedocs
