@@ -1,0 +1,7 @@
+site_name: I-Simpa wiki
+pages:
+- ['index.md', 'Home']
+- ['Installation.md', 'Setup', 'Installation']
+- ['Update.md', 'Setup', 'Update']
+- ['Uninstallation.md', 'Setup', 'Uninstallation']
+theme: readthedocs
