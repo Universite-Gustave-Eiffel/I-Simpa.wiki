@@ -1,7 +1,7 @@
 site_name: I-Simpa user manual
-repo_url: https://github.com/Ifsttar/I-Simpa/wiki
 pages:
-- ['Home.md', 'Home']
+- ['Index.md', 'Home']
 - ['Installation.md', 'Setup', 'Installation']
 - ['Update.md', 'Setup', 'Update']
 - ['Uninstallation.md', 'Setup', 'Uninstallation']
+theme: readthedocs
