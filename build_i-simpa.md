@@ -10,10 +10,31 @@ All intermediate files (platform dependent build files) are not pushed to git. O
 
 # Build I-SIMPA under Windows
 
+## Download applications
+
+At the time of writing this tutorial the last Visual C++ compiler is Visual C++ Community 2015. Download it freely on microsoft website.
+
+Download and execute CMake setup on official website (cmake.org).
+
 ## Download binary dependency
 
 The first step is to download all dependency as CMake will not do it for you.
 
-Visual C++ Express binary version of Boost
+Visual C++ Express binary version of Boost (boost_1_60_0-msvc-14.0-64.exe for 64 bits) 
 http://sourceforge.net/projects/boost/files/boost-binaries/
+
+## Set path
+
+Add the following environment variables
+BOOST_INCLUDEDIR C:\boost_1_60_0
+BOOST_LIBRARYDIR C:\boost_1_60_0\lib64-msvc-14.0
+BOOST_ROOT       C:\boost_1_60_0
+
+## Make Visual C++ solution file
+
+Run CMake, select the source folder I-SIMPA (git root directory) and an empty folder (ex: on your desktop)
+
+Click on **Configure**, select Visual Studio Win64 (for 64 bits builds). Click on **Generate** to make VisualC project.
+
+Open the isimpa.sln project with visual studio. The project is ready to compile.
 
