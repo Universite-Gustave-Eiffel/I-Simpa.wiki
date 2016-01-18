@@ -25,9 +25,12 @@ http://sourceforge.net/projects/boost/files/boost-binaries/
 
 ## Set path
 
-Add the following environment variables
+Add the following environment variables:
+
 BOOST_INCLUDEDIR C:\boost_1_60_0
+
 BOOST_LIBRARYDIR C:\boost_1_60_0\lib64-msvc-14.0
+
 BOOST_ROOT       C:\boost_1_60_0
 
 ## Make Visual C++ solution file
