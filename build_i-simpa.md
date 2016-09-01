@@ -4,8 +4,6 @@
 
 I-SIMPA is a multi-module project. Some modules requires other to be built. 
 
-TODO dependency graph
-
 All intermediate files (platform dependent build files) are not pushed to git. Only CMake remain in order to build platform specific project files (Visual C++ for windows, makefile under linux/macos)
 
 # Build I-SIMPA under Windows
@@ -22,6 +20,11 @@ The first step is to download all dependency as CMake will not do it for you.
 
 Visual C++ Express binary version of Boost (boost_1_60_0-msvc-14.0-64.exe for 64 bits) 
 http://sourceforge.net/projects/boost/files/boost-binaries/
+
+Python 64 bits
+
+wxWidgets 3.1.0 https://github.com/wxWidgets/wxWidgets/releases/tag/v3.1.0
+
 
 ## Set path
 
