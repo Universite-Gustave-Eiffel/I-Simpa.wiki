@@ -18,7 +18,7 @@ Download and execute CMake setup on official website (cmake.org).
 
 The first step is to download all dependency as CMake will not do it for you.
 
- - Visual C++ Express binary version of Boost (boost_1_60_0-msvc-14.0-64.exe for 64 bits) 
+- Visual C++ Express binary version of Boost (boost_1_60_0-msvc-14.0-64.exe for 64 bits) 
 http://sourceforge.net/projects/boost/files/boost-binaries/
 - Python 2.7 64 bits
 - wxWidgets 3.1.0 wxMSW-3.1.0_vc140_x64_Dev.7z https://github.com/wxWidgets/wxWidgets/releases/tag/v3.1.0
