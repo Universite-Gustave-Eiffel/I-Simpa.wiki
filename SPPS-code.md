@@ -1,3 +1,0 @@
-## SPPS calculation parameters
-
-
