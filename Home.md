@@ -11,7 +11,7 @@ This wiki is **dedicated to the Contributors.**
 * [Propose new GUI icons](Propose new GUI icons)
 * [Add colormap](Add colormap)
 
-## Contributor License agreement
+## Contributor License Agreement
 For legal reasons, contributors are asked to agree with a Contributor License Agreement (for Individual or for Entity). Contributors will be added in the 'About' dialog box of I-Simpa. For more information visit the following page: http://i-simpa.ifsttar.fr/contribute/contribute/
 
 
