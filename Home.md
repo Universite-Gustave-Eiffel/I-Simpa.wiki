@@ -1,8 +1,18 @@
-
 [[/images/I-Simpa-logo.jpg|width=500px]]
 
-The **official I-Simpa User Guide** is http://i-simpa-wiki.readthedocs.io/en/latest/
+For users, the **official I-Simpa User Guide** is available at http://i-simpa-wiki.readthedocs.io/en/latest/
 
-## Advanced user and developer documentation
+This wiki is **dedicated to the Contributors.**
 
-[Running SPPS without GUI](spps_shell)
+## Contributing
+* [Report Issues](Report Issues)
+* [Contribute to the code](Contribute to the code)
+* [Translate I-Simpa](Translate I-Simpa)
+* [Propose I-Simpa GUI icons](Propose GUI icons)
+* [Add colormap](Add colormap)
+
+## Contributor License agreement
+For legal reasons, contributors are asked to agree with a contributor license agreement. Contact us [I-Simpa[at]Ifsttar.fr](mailto:I-Simpa@]Ifsttar.fr) for more information.
+
+
+
