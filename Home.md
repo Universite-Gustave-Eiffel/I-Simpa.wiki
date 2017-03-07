@@ -12,7 +12,7 @@ This wiki is **dedicated to the Contributors.**
 * [Add colormap](Add colormap)
 
 ## Contributor License agreement
-For legal reasons, contributors are asked to agree with a contributor license agreement. Contact us [I-Simpa[at]Ifsttar.fr](mailto:I-Simpa@]Ifsttar.fr) for more information.
+For legal reasons, contributors are asked to agree with a contributor license agreement. Contributors will be added in the 'About' dialog box of I-Simpa. Contact us [I-Simpa[at]Ifsttar.fr](mailto:I-Simpa@]Ifsttar.fr) for more information.
 
 
 
