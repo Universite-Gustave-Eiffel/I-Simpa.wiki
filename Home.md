@@ -1,4 +1,4 @@
-[[/images/I-Simpa-logo.jpg|width=500px]]
+[[/images/I-Simpa-logo.jpg|width=400px]]
 
 For users, the **official I-Simpa User Guide** is available at http://i-simpa-wiki.readthedocs.io/en/latest/
 
