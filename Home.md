@@ -8,6 +8,7 @@ This wiki is **dedicated to the Contributors.**
 * [Report Issues](Report Issues)
 * [Contribute to the code](Contribute to the code)
 * [Translate I-Simpa](Translate I-Simpa)
+* [Write documentation](Write documentation)
 * [Propose new GUI icons](Propose new GUI icons)
 * [Add colormap](Add colormap)
 
