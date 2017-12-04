@@ -11,7 +11,7 @@ An example of how to install h5py library.
 ```cmd
 cd "C:\Program Files\I-Simpa\"
 python.exe -m ensurepip
-Scripts\pip.exe install hf5py
+Scripts\pip.exe install h5py
 ```
 
 The library is now installed and available for the next start of I-Simpa.
