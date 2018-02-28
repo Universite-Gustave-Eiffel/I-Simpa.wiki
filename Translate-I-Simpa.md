@@ -54,3 +54,15 @@ In Transifex:
 In a next step:
 - A Reviewer will valid the translation and upload the translation to the source code on GitHub
 - If accepted, your contribution will be displayed in the I-Simpa software (remember that contributors should accept and sign the **License Agreement for Contributors** at the following page: http://i-simpa.ifsttar.fr/contribute/contribute/
+
+# Test I-Simpa with translated files
+
+You can preview the translation while you are translating I-Simpa.
+
+You can use PoEdit software to test the translation with I-Simpa by placing the internat.po file (I-Simpa GUI) into
+
+`I-Simpa\locale\pt\LC_MESSAGES\internat.po`
+
+Here **pt** for Portuguese language.
+
+When you save your work in PoEdit, it will create a internat.mo file. This file is used by I-Simpa on startup to translate the strings.
