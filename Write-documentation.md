@@ -11,4 +11,4 @@
 - For minor changes, you can directly modify the documentation files in the repository and commit the changes
 - For major changes, we recommend you to fork the I-Simpa project and to modify the documentation files  
 - Once the pull is requested, a Reviewer will valid the contributions and update the main repository
-- If accepted, your contribution will be displayed in the I-Simpa software (remember that contributors should accept and sign the **License Agreement for Contributors** at the following page: http://i-simpa.ifsttar.fr/contribute/contribute/
+- If accepted, your contribution will be displayed in the I-Simpa software (remember that contributors should accept and sign the **License Agreement for Contributors** at the following page: http://i-simpa.ifsttar.fr/community/contribute/contribute-to-the-code/
