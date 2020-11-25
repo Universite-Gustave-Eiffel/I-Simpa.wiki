@@ -1,1 +1,1 @@
-| [I-Simpa website](http://i-simpa.ifsttar.fr/) | [Forum](http://i-simpa.ifsttar.fr/community/mailing-lists-and-forum/) | [Report an issue](https://github.com/Ifsttar/I-Simpa/issues) | Copyright © Ifsttar
+| [I-Simpa website](http://i-simpa.ifsttar.fr/) | [User Guide](https://i-simpa-wiki.readthedocs.io/en/latest/index.html) | [Forum](http://i-simpa.ifsttar.fr/community/mailing-lists-and-forum/) | [Report an issue](https://github.com/Ifsttar/I-Simpa/issues) | Copyright © Université Gustave Eiffel
