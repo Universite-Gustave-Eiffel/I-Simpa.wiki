@@ -110,6 +110,93 @@ Receivers can contain other groups of Point Receivers. In practice this correspo
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_sound_source_close.png
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_sound_source_open.png
 
+### `tree_surfaces`
+* Type: `folder`
+* Function: Folder that contains scene surfaces
+* Comment: The 3D model is made up of a set of Surfaces. For practical reasons, these Surfaces can be grouped into groups.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_surfaces_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_surfaces_open.png
+
+### `tree_volumes`
+* Type: `folder`
+* Function: Group of volumes
+* Comment: See `tree_volume`
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_volumes_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_volumes_open.png
+
+### `tree_volume`
+* Type: `folder`
+* Function: Group of volumes
+* Comment: The 3D model can be made up of several propagation zones, called Volumes. The representation of a Volume can be symbolized by a given volume in a 3D wireframe geometry.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_volume_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_volume_open.png
+
+### `tree_project`
+* Type: `folder`
+* Function: Root folder that contains all the data of the project
+* Comment: Contains the global parameters of the Project, i.e. Display, Database, Configuration, Environment and Information items.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_project_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_project_open.png
+
+### `tree_data`
+* Type: `folder`
+* Function: Root folder that contains all the data of the scene
+* Comment: Contains all the groups Volume, Fittings, Surfaces, Sound sources, Punctual receivers, Surface receivers.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_data_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_data_open.png
+
+### `tree_database`
+* Type: `folder`
+* Function: Root folder that contains all additional data
+* Comment: Contains all the data: Materials, Spectrum, Directivies.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_database_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_database_open.png
+
+### `tree_user_materials`
+* Type: `folder`
+* Function: Root folder that contains Users materials
+* Comment: Contains Users materials (can be created by the user)
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_user_materials_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_user_materials_open.png
+
+### `tree_application_materials`
+* Type: `folder`
+* Function: Root folder that contains Application materials
+* Comment: Contains Application materials (materials that cannot be modified)
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_application_materials_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_application_materials_open.png
+
+### `tree_material`
+* Type: `folder`
+* Function: Folder that contains he material properties
+* Comment: Folder that contains he material properties
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_material_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_material_open.png
+
+### `tree_user_spectrums`
+* Type: `folder`
+* Function: Root folder that contains Users spectrums
+* Comment: Contains Users materials (can be created by the user)
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_user_spectrums_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_user_spectrums_open.png
+
+### `tree_application_spectrums`
+* Type: `folder`
+* Function: Root folder that contains Application spectrums
+* Comment: Contains Application materials (materials that cannot be modified)
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_application_spectrums_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_application_spectrums_open.png
+
+### `tree_cores`
+* Type: `folder`
+* Function: Root folder that contains all numerical codes (not currently visible)
+* Comment: This is not used in the current I-Simpa version
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_cores_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_cores_open.png
+
+
+
+
 
 ## Icons of the `Popup` menus
 
