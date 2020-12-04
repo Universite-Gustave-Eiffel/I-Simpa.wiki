@@ -290,10 +290,70 @@ Receivers can contain other groups of Point Receivers. In practice this correspo
 * Comment: The Calculation Codes must be configured before execution (parameters and calculation properties). The associated icon can be a gear (classic representation in some software).
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_disk_particle.png
 
+### `tree_el_3d_display`
+* Type: `element`
+* Function: Property element for 3D Rendering or Display of an object in the 3D scene.
+* Comment: It is possible to modify the graphic attributes (display color, label display...) of some objects in the 3D scene (volume, size, sound sources...). The associated icon (common to all concerned objects) must refer to the notion of 3D representation.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_el_3d_display.png
 
+### `tree_el_position`
+* Type: `element`
+* Function: Generic element for setting the Position (x,y,z) of the object.
+* Comment: Some objects (fittings, sound sources, point receivers, etc.) need to be positioned exactly in 3D space by specifying the coordinates (x,y,z). The associated icon can simply refer to (x,y,z).
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_el_position.png
+
+### `tree_el_triangle`
+* Type: `element`
+* Function: Generic element for a spectrum.
+* Comment: Some objects (materials, sources, etc.) require the definition of attributes of the Sound Spectrum type (data set by frequency band). The associated icon can display the symbolism of a sound spectrum.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_el_triangle.png
+
+### `tree_tetmesh_parameters`
+* Type: `element`
+* Function: Property element of a meshing.
+* Comment: Some Calculation Codes require a meshing. The associated icon can display the symbolism of a set of meshes.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_tetmesh_parameters.png
 
 ## Icons of the `Popup` menus
 
 The `Popup` menu icons can be accessed by right-clicking on items or folders in the tree structure.
+
+### `popup_delete`
+* Function: Delete an element.
+* Comment: Delete an element.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/popup_delete.png
+
+### `popup_new`
+* Function: New element.
+* Comment: New element.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/popup_new.png
+
+### `popup_show_property`
+* Function: Show the property of an element.
+* Comment: Show the property of an element.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/popup_show_property.png
+
+### `popup_copy`
+* Function: Copy an element.
+* Comment: Copy an element.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/popup_copy.png
+
+### `popup_paste`
+* Function: Paste an element.
+* Comment: Paste an element.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/popup_paste.png
+
+### `popup_launch_calculation`
+* Function: Run a numerical code.
+* Comment: Run a numerical code.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/popup_launch_calculation.png
+
+### `popup_rename`
+* Function: Rename an element.
+* Comment: Rename an element.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/popup_rename.png
+
+
+
 
 ## Icons associated with the `Toolbars`
