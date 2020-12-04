@@ -194,6 +194,71 @@ Receivers can contain other groups of Point Receivers. In practice this correspo
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_cores_close.png
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_cores_open.png
 
+### `tree_sppscore`
+* Type: `folder`
+* Function: SPPS numerical code
+* Comment: This calculation code is based on the tracking of sound particles in the 3D scene in order to model the acoustic propagation. It can be represented, for example, by a set of balls/balls propagating in a 3D scene.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_sppscore_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_sppscore_open.png
+
+### `tree_standartcore`
+* Type: `folder`
+* Function: SPPS numerical code
+* Comment: This calculation code uses simple mathematical relationships (Reverberation Theory or Sabine Theory) to calculate the different acoustic parameters of the scene. The icon may refer to the name of the acoustician who developed this theory (W.C. Sabine).
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_standartcore_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_standartcore_open.png
+
+### `tree_disk_folder`
+* Type: `folder`
+* Function: Folder symbol
+* Comment: A certain amount of data (such as calculation results) is stored on the computer's hard disk, inside Folders. Can be represented using the classic Windows Folders representation icons (visible from an Explorer).
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_disk_folder_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_disk_folder_open.png
+
+### `tree_rendering_folder`
+* Type: `folder`
+* Function: Folder that contains 3D scene rendering
+* Comment: Folder that contains 3D scene rendering.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_rendering_folder_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_rendering_folder_open.png
+
+### `tree_root_materials`
+* Type: `folder`
+* Function: Root folder for materials
+* Comment: Root folder for materials.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_root_materials_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_root_materials_open.png
+
+### `tree_root_spectrums`
+* Type: `folder`
+* Function: Root folder for spectrums
+* Comment: Root folder for spectrums.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_root_spectrums_close.png
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_root_spectrums_open.png
+
+### `tree_origin`
+* Type: `folder`
+* Function: This element is used to define the graphical attributes of the 3D axis.
+* Comment: This element is used to define the graphical attributes of the 3D axis.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_origin.png
+
+### `tree_project_author`
+* Type: `folder`
+* Function: This element is used to give information about the projects.
+* Comment: This element is used to give information about the project (date of creation, author, comments...).
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_project_author.png
+
+### `tree_environment`
+* Type: `folder`
+* Function: This element contains the atmospheric conditions of the propagation environment (Environment).
+* Comment: This element contains the atmospheric conditions of the propagation environment (temperature, humidity...).
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_environment.png
+
+### `tree_information`
+* Type: `folder`
+* Function: This element contains information about the 3D scene.
+* Comment: This element contains information about the 3D scene (number of sources, fittings...)
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_information.png
 
 
 
