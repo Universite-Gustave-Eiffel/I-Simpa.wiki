@@ -320,40 +320,115 @@ The `Popup` menu icons can be accessed by right-clicking on items or folders in 
 
 ### `popup_delete`
 * Function: Delete an element.
-* Comment: Delete an element.
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/popup_delete.png
 
 ### `popup_new`
 * Function: New element.
-* Comment: New element.
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/popup_new.png
 
 ### `popup_show_property`
 * Function: Show the property of an element.
-* Comment: Show the property of an element.
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/popup_show_property.png
 
 ### `popup_copy`
 * Function: Copy an element.
-* Comment: Copy an element.
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/popup_copy.png
 
 ### `popup_paste`
 * Function: Paste an element.
-* Comment: Paste an element.
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/popup_paste.png
 
 ### `popup_launch_calculation`
 * Function: Run a numerical code.
-* Comment: Run a numerical code.
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/popup_launch_calculation.png
 
 ### `popup_rename`
 * Function: Rename an element.
-* Comment: Rename an element.
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/popup_rename.png
 
 
-
-
 ## Icons associated with the `Toolbars`
+
+### `toolbar_newproject`
+* Function: Close the current project and create a new project.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_newproject.png
+
+### `toolbar_openproject`
+* Function: Open a project.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_openproject.png
+
+### `toolbar_saveproject`
+* Function: Save the current project.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_saveproject.png
+
+### `toolbar_saveprojectas`
+* Function: Save the current project as/to.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_saveprojectas.png
+
+### `toolbar_showfaceonly`
+* Function: 3D view option: show faces.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_showfaceonly.png
+
+### `toolbar_showsidesonly`
+* Function: 3D view option: show lines.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_showsidesonly.png
+
+### `toolbar_showfacewithsides`
+* Function: 3D view option: show faces and lines.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_showfacewithsides.png
+
+### `toolbar_camera_movetoorigin`
+* Function: 3D view option: reset camera to default view.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_camera_movetoorigin.png
+
+### `toolbar_camera_firstperson`
+* Function: 3D view option: set camera at first person.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_camera_firstperson.png
+
+### `toolbar_camera_rotation`
+* Function: 3D view option: rotate camera.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_camera_rotation.png
+
+### `toolbar_run_tetmesh`
+* Function: Run meshing.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_run_tetmesh.png
+
+### `toolbar_show_hide_tetmesh`
+* Function: 3D view meshing option: display/hide meshing.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_show_hide_tetmesh.png
+
+### `toolbar_animation_previousstep`
+* Function: Animation option: previous time step
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_animation_previousstep.png
+
+### `toolbar_animation_start`
+* Function: Animation option: play animation
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_animation_start.png
+
+### `toolbar_animation_nextstep`
+* Function: Animation option: next time step
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_animation_nextstep.png
+
+### `toolbar_animation_pause`
+* Function: Animation option: pause animation
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_animation_pause.png
+
+### `toolbar_animation_stop`
+* Function: Animation option: stop animation
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_animation_stop.png
+
+### `toolbar_hideallanimations`
+* Function: Animation option: remove all data animation in memory
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_hideallanimations.png
+
+### `toolbar_tool_camera`
+* Function: Mouse selection option: camera mode
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_tool_camera.png
+
+### `toolbar_tool_faceselection`
+* Function: Mouse selection option: face slection
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_tool_faceselection.png
+
+### `toolbar_tool_extractlvl`
+* Function: Mouse selection option: extract data from 3D scene
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/toolbar_tool_extractlvl.png
