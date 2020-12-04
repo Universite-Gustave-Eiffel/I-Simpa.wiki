@@ -237,29 +237,58 @@ Receivers can contain other groups of Point Receivers. In practice this correspo
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_root_spectrums_open.png
 
 ### `tree_origin`
-* Type: `folder`
+* Type: `element`
 * Function: This element is used to define the graphical attributes of the 3D axis.
 * Comment: This element is used to define the graphical attributes of the 3D axis.
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_origin.png
 
 ### `tree_project_author`
-* Type: `folder`
+* Type: `element`
 * Function: This element is used to give information about the projects.
 * Comment: This element is used to give information about the project (date of creation, author, comments...).
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_project_author.png
 
 ### `tree_environment`
-* Type: `folder`
+* Type: `element`
 * Function: This element contains the atmospheric conditions of the propagation environment (Environment).
 * Comment: This element contains the atmospheric conditions of the propagation environment (temperature, humidity...).
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_environment.png
 
 ### `tree_information`
-* Type: `folder`
+* Type: `element`
 * Function: This element contains information about the 3D scene.
 * Comment: This element contains information about the 3D scene (number of sources, fittings...)
 * Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_information.png
 
+### `tree_disk_default_file`
+* Type: `element`
+* Function: This element represent a file.
+* Comment: In rare cases, this icon can be used to represent a File whose extension is not recognized, neither by the I-Simpa interface, nor by the operating system (OS). Generally this is the case when a file is associated to a software under the OS but not to an icon.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_disk_default_file.png
+
+### `tree_disk_gabe`
+* Type: `element`
+* Function: This element represent a `gabe` file.
+* Comment: The data resulting from the calculation are stored in Files in gabe format. The corresponding data can then be displayed in the interface as spreadsheets (as with MS Excel).
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_disk_gabe.png
+
+### `tree_disk_rs`
+* Type: `element`
+* Function: Represents a File containing the data to display an animated noise map.
+* Comment: The data in this File is used to display a noise map. Can be represented by a color gradient.
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_disk_rs.png
+
+### `tree_disk_particle`
+* Type: `element`
+* Function: Represents a File containing the data to display an animated noise map.
+* Comment: Represents a File containing the coordinates of the sound particles in the scene (use SPPS code only).
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_disk_particle.png
+
+### `tree_el_configuration`
+* Type: `element`
+* Function: Properties of calculation code.
+* Comment: The Calculation Codes must be configured before execution (parameters and calculation properties). The associated icon can be a gear (classic representation in some software).
+* Filename: https://github.com/Ifsttar/I-Simpa/blob/master/currentRelease/Bitmaps/tree_disk_particle.png
 
 
 
