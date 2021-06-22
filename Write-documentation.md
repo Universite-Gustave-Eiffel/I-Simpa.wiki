@@ -3,7 +3,7 @@
 * The documentation of I-Simpa is located in the folder `I-Simpa/Docs/` for the text and in the `I-Simpa/Docs/images/` for the image
 * The documentation is written with the [reStructuredText](http://sphinx.pocoo.org/rest.html) format
 * The documentation is built using [Sphinx](sphinx.pocoo.org) and hosted by [Read the Docs](http://readthedocs.org/) (online documentation)
-* The online documentation is automatically built and updated once the modification are validated
+* The online documentation is automatically built and updated once the modification are validated: https://i-simpa-wiki.readthedocs.io/fr/latest/
 
 # Contribute to the documentation
 
