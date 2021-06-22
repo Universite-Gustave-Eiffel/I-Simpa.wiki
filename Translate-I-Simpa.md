@@ -2,7 +2,7 @@ You are cordially invited to contribute I-Simpa. One way to help us is to transl
 
 # Principle
 
-The translation of I-Simpa is managed thanks to the [Transifex](https://www.transifex.com/) platform, a free-to-use website enabling users to collaboratively translate open-source projects. To do so, you just have to [create a free account](https://www.transifex.com/signup/). Then, you can access to the Transifex NoiseCapture project [HERE](https://www.transifex.com/LAE/i-simpa/dashboard/).
+The translation of I-Simpa is managed thanks to the [Transifex](https://www.transifex.com/) platform, a free-to-use website enabling users to collaboratively translate open-source projects. To do so, you just have to [create a free account](https://www.transifex.com/signup/). Then, you can access to the Transifex I-Simpa project [HERE](https://www.transifex.com/LAE/i-simpa/dashboard/).
 
 ## Team
 A langage is manage by a team, which is composed of 3 rules:
