@@ -15,3 +15,7 @@ Scripts\pip.exe install h5py
 ```
 
 The library is now installed and available for the next start of I-Simpa.
+
+It can be done from inside the intpreter too:
+
+https://inventwithpython.com/blog/2022/08/25/how-to-run-pip-from-the-python-interactive-shell/
